@@ -1,11 +1,11 @@
 // 自动生成 - 请勿手动编辑
-// 更新时间: 2026-12-03 06:10:03 (北京时间)
+// 更新时间: 2026-12-03 07:11:33 (北京时间)
 // 数据来源: UAPIS + XXAPI
 // 云端自动化: GitHub Actions (每天 9:00 自动更新)
 const TREND_DATA = {
   "date": "2026-12-03",
-  "time": "06:10:03",
-  "timestamp": 1796249403,
+  "time": "07:11:33",
+  "timestamp": 1796253093,
   "platforms": {
     "douyin": 20,
     "weibo": 20,
@@ -17,8 +17,31 @@ const TREND_DATA = {
   "total": 200,
   "trends": [
     {
-      "id": "fa5dbdc7ca09",
+      "id": "1f71a5f92527",
       "rank": 1,
+      "title": "巴萨马竞对决悬念拉满了",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "douyin",
+      "platformName": "抖音热搜",
+      "platformColor": "#000000",
+      "category": "其他热点",
+      "link": "https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86?type=general",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论巴萨马竞对决悬念拉满了，让仔仔们各抒己见",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「巴萨马竞对决悬念拉满了」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把巴萨马竞对决悬念拉满了相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 1
+    },
+    {
+      "id": "062d1ded7f6c",
+      "rank": 2,
       "title": "东部战区就东海战备巡航发声",
       "hot": 0,
       "hotDisplay": "-",
@@ -34,30 +57,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论东部战区就东海战备巡航发声，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 1
-    },
-    {
-      "id": "6addb9b0c466",
-      "rank": 2,
-      "title": "巴萨马竞对决悬念拉满了",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "douyin",
-      "platformName": "抖音热搜",
-      "platformColor": "#000000",
-      "category": "其他热点",
-      "link": "https://www.douyin.com/search/%E5%B7%B4%E8%90%A8%E9%A9%AC%E7%AB%9E%E5%AF%B9%E5%86%B3%E6%82%AC%E5%BF%B5%E6%8B%89%E6%BB%A1%E4%BA%86?type=general",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把巴萨马竞对决悬念拉满了相关迷惑发言发给小火人解读",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「巴萨马竞对决悬念拉满了」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论巴萨马竞对决悬念拉满了，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起东部战区就东海战备巡航发声相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 2
@@ -74,7 +74,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.douyin.com/search/%E4%B8%AD%E5%9B%BD%E9%A6%96%E6%AC%A1%E8%BF%88%E5%85%A5%E6%9E%81%E9%AB%98%E4%BA%BA%E7%B1%BB%E5%8F%91%E5%B1%95%E6%B0%B4%E5%B9%B3?type=general",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起中国首次迈入极高人类发展水平相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把中国首次迈入极高人类发展水平相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「中国首次迈入极高人类发展水平」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -97,13 +97,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.douyin.com/search/%E4%B8%BA%E8%BF%99%E5%8F%A3%E4%B8%AD%E5%9B%BD%E5%91%B3%E9%81%93%E6%89%93call?type=general",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论为这口中国味道打call，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起为这口中国味道打call相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「为这口中国味道打call」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起为这口中国味道打call相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把为这口中国味道打call相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 4
@@ -120,7 +120,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E9%92%A62%3A1%E8%B4%B9%E5%88%A9%E5%85%8B%E6%96%AF%E5%8B%92%E5%B8%83%E4%BC%A6?type=general",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把王楚钦2:1费利克斯勒布伦相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起王楚钦2:1费利克斯勒布伦相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「王楚钦2:1费利克斯勒布伦」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -143,13 +143,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.douyin.com/search/%E2%80%9C%E8%82%A1%E7%A5%9E%E2%80%9D%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96?type=general",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论“股神”巴菲特去世，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起“股神”巴菲特去世相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「“股神”巴菲特去世」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把“股神”巴菲特去世相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论“股神”巴菲特去世，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 6
@@ -166,43 +166,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.douyin.com/search/%E6%9C%80%E5%A5%BD%E5%90%83%E7%9A%84%E6%8A%96%E9%9F%B3%E9%9D%9E%E9%81%97%E5%98%89%E5%B9%B4%E5%8D%8E%E6%9D%A5%E4%BA%86?type=general",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论最好吃的抖音非遗嘉年华来了，让仔仔们各抒己见",
+      "idea": "TA啥意思：把最好吃的抖音非遗嘉年华来了相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「最好吃的抖音非遗嘉年华来了」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把最好吃的抖音非遗嘉年华来了相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起最好吃的抖音非遗嘉年华来了相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 7
     },
     {
-      "id": "ddfa63422d9b",
+      "id": "37b13a204e72",
       "rank": 8,
-      "title": "在新疆的每分每秒都超幸福",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "douyin",
-      "platformName": "抖音热搜",
-      "platformColor": "#000000",
-      "category": "其他热点",
-      "link": "https://www.douyin.com/search/%E5%9C%A8%E6%96%B0%E7%96%86%E7%9A%84%E6%AF%8F%E5%88%86%E6%AF%8F%E7%A7%92%E9%83%BD%E8%B6%85%E5%B9%B8%E7%A6%8F?type=general",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论在新疆的每分每秒都超幸福，让仔仔们各抒己见",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「在新疆的每分每秒都超幸福」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起在新疆的每分每秒都超幸福相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 8
-    },
-    {
-      "id": "72d246413325",
-      "rank": 9,
       "title": "小张科普视频成国考考题材料",
       "hot": 0,
       "hotDisplay": "-",
@@ -212,13 +189,36 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.douyin.com/search/%E5%B0%8F%E5%BC%A0%E7%A7%91%E6%99%AE%E8%A7%86%E9%A2%91%E6%88%90%E5%9B%BD%E8%80%83%E8%80%83%E9%A2%98%E6%9D%90%E6%96%99?type=general",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起小张科普视频成国考考题材料相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把小张科普视频成国考考题材料相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「小张科普视频成国考考题材料」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
         "script": "用Open仔仔替你发起小张科普视频成国考考题材料相关话题，精准匹配同好交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 8
+    },
+    {
+      "id": "c1aae621547d",
+      "rank": 9,
+      "title": "王莉霞一审被判无期",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "douyin",
+      "platformName": "抖音热搜",
+      "platformColor": "#000000",
+      "category": "其他热点",
+      "link": "https://www.douyin.com/search/%E7%8E%8B%E8%8E%89%E9%9C%9E%E4%B8%80%E5%AE%A1%E8%A2%AB%E5%88%A4%E6%97%A0%E6%9C%9F?type=general",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论王莉霞一审被判无期，让仔仔们各抒己见",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「王莉霞一审被判无期」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "仔仔世界搭场景讨论王莉霞一审被判无期，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 9
@@ -235,13 +235,13 @@ const TREND_DATA = {
       "category": "生活日常",
       "link": "https://www.douyin.com/search/%E7%A7%8B%E5%86%AC%E9%AB%98%E7%BA%A7%E6%84%9F%E5%87%BA%E7%89%87%E7%A9%BF%E6%90%AD?type=general",
       "duoshanScore": 75,
-      "idea": "用做个表情包把秋冬高级感出片穿搭相关日常做成仔仔版表情包发动态",
+      "idea": "用仔仔还原秋冬高级感出片穿搭日常场景，仔仔陪你打卡生活仪式感",
       "brief": {
         "zaiZaiPlay": "在仔仔世界复刻「秋冬高级感出片穿搭」生活场景，仔仔替你记录日常",
         "skillBind": "技能：今日塔罗（【文字+生图】小火人抽塔） + 做个表情包（【生图】小火人识别图片+）",
         "circle": "圈层：生活圈、校园圈",
         "event": "七夕/KOC通用",
-        "script": "用仔仔还原秋冬高级感出片穿搭日常场景，仔仔陪你打卡生活仪式感",
+        "script": "今日塔罗：出门前让小火人抽牌看秋冬高级感出片穿搭是否适合今天尝试",
         "tags": "#多闪仔仔 #有多闪不孤单 #多闪二次元相亲角 #在多闪遇到正缘了"
       },
       "globalRank": 10
@@ -270,25 +270,25 @@ const TREND_DATA = {
       "globalRank": 11
     },
     {
-      "id": "a167cec26d03",
+      "id": "4c77a3d2e95f",
       "rank": 12,
-      "title": "王莉霞一审被判无期",
+      "title": "蔡徐坤演唱会厚嗓含金量",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "douyin",
       "platformName": "抖音热搜",
       "platformColor": "#000000",
-      "category": "其他热点",
-      "link": "https://www.douyin.com/search/%E7%8E%8B%E8%8E%89%E9%9C%9E%E4%B8%80%E5%AE%A1%E8%A2%AB%E5%88%A4%E6%97%A0%E6%9C%9F?type=general",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论王莉霞一审被判无期，让仔仔们各抒己见",
+      "category": "音乐热歌",
+      "link": "https://www.douyin.com/search/%E8%94%A1%E5%BE%90%E5%9D%A4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8E%9A%E5%97%93%E5%90%AB%E9%87%91%E9%87%8F?type=general",
+      "duoshanScore": 80,
+      "idea": "用仔仔搭音乐会场景，仔仔翻唱蔡徐坤演唱会厚嗓含金量并@好友仔仔来听",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「王莉霞一审被判无期」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论王莉霞一审被判无期，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
+        "zaiZaiPlay": "在仔仔世界搭舞台场景，仔仔翻唱「蔡徐坤演唱会厚嗓含金量」，邀请同好仔仔合唱",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争） + 取名大师（【文字】小火人玩文字梗，）",
+        "circle": "圈层：音乐圈、追星圈",
+        "event": "七夕/KOC通用",
+        "script": "用取名大师给粉丝起蔡徐坤演唱会厚嗓含金量相关的专属昵称",
+        "tags": "#多闪仔仔 #有多闪不孤单 #在多闪跨次元相遇 #多闪二次元相亲角"
       },
       "globalRank": 12
     },
@@ -304,7 +304,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.douyin.com/search/%E2%80%9C%E6%9C%89%E4%BA%BA%E5%81%B7%E6%8B%86%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E2%80%9D%E4%B8%8D%E5%AE%9E?type=general",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论“有人偷拆成昆铁路”不实，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起“有人偷拆成昆铁路”不实相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「“有人偷拆成昆铁路”不实」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -316,77 +316,54 @@ const TREND_DATA = {
       "globalRank": 13
     },
     {
-      "id": "ac3e87cb8fd0",
+      "id": "9365ce50a50f",
       "rank": 14,
-      "title": "蔡徐坤演唱会厚嗓含金量",
+      "title": "火旺一口气官宣16首歌",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "douyin",
       "platformName": "抖音热搜",
       "platformColor": "#000000",
       "category": "音乐热歌",
-      "link": "https://www.douyin.com/search/%E8%94%A1%E5%BE%90%E5%9D%A4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8E%9A%E5%97%93%E5%90%AB%E9%87%91%E9%87%8F?type=general",
+      "link": "https://www.douyin.com/search/%E7%81%AB%E6%97%BA%E4%B8%80%E5%8F%A3%E6%B0%94%E5%AE%98%E5%AE%A316%E9%A6%96%E6%AD%8C?type=general",
       "duoshanScore": 80,
-      "idea": "畅聊晚自习发起「蔡徐坤演唱会厚嗓含金量 vs XX 哪首更上头」话题，让小火人抬杠",
+      "idea": "用仔仔搭音乐会场景，仔仔翻唱火旺一口气官宣16首歌并@好友仔仔来听",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界搭舞台场景，仔仔翻唱「蔡徐坤演唱会厚嗓含金量」，邀请同好仔仔合唱",
+        "zaiZaiPlay": "在仔仔世界搭舞台场景，仔仔翻唱「火旺一口气官宣16首歌」，邀请同好仔仔合唱",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争） + 取名大师（【文字】小火人玩文字梗，）",
         "circle": "圈层：音乐圈、追星圈",
         "event": "七夕/KOC通用",
-        "script": "用仔仔搭音乐会场景，仔仔翻唱蔡徐坤演唱会厚嗓含金量并@好友仔仔来听",
+        "script": "用取名大师给粉丝起火旺一口气官宣16首歌相关的专属昵称",
         "tags": "#多闪仔仔 #有多闪不孤单 #在多闪跨次元相遇 #多闪二次元相亲角"
       },
       "globalRank": 14
     },
     {
-      "id": "15815508699f",
+      "id": "4058772400f4",
       "rank": 15,
-      "title": "张安达6:3淘汰肖国栋会师赵心童",
+      "title": "在新疆的每分每秒都超幸福",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "douyin",
       "platformName": "抖音热搜",
       "platformColor": "#000000",
       "category": "其他热点",
-      "link": "https://www.douyin.com/search/%E5%BC%A0%E5%AE%89%E8%BE%BE6%3A3%E6%B7%98%E6%B1%B0%E8%82%96%E5%9B%BD%E6%A0%8B%E4%BC%9A%E5%B8%88%E8%B5%B5%E5%BF%83%E7%AB%A5?type=general",
+      "link": "https://www.douyin.com/search/%E5%9C%A8%E6%96%B0%E7%96%86%E7%9A%84%E6%AF%8F%E5%88%86%E6%AF%8F%E7%A7%92%E9%83%BD%E8%B6%85%E5%B9%B8%E7%A6%8F?type=general",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把张安达6:3淘汰肖国栋会师赵心童相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论在新疆的每分每秒都超幸福，让仔仔们各抒己见",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「张安达6:3淘汰肖国栋会师赵心童」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「在新疆的每分每秒都超幸福」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起张安达6:3淘汰肖国栋会师赵心童相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论在新疆的每分每秒都超幸福，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 15
     },
     {
-      "id": "2b912aa305cb",
+      "id": "e4c3bea3544e",
       "rank": 16,
-      "title": "我又懵懵懂懂过了一年",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "douyin",
-      "platformName": "抖音热搜",
-      "platformColor": "#000000",
-      "category": "其他热点",
-      "link": "https://www.douyin.com/search/%E6%88%91%E5%8F%88%E6%87%B5%E6%87%B5%E6%87%82%E6%87%82%E8%BF%87%E4%BA%86%E4%B8%80%E5%B9%B4?type=general",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论我又懵懵懂懂过了一年，让仔仔们各抒己见",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「我又懵懵懂懂过了一年」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起我又懵懵懂懂过了一年相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 16
-    },
-    {
-      "id": "7fc971da9a7f",
-      "rank": 17,
       "title": "当你是最终反派但你状况百出",
       "hot": 0,
       "hotDisplay": "-",
@@ -396,7 +373,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.douyin.com/search/%E5%BD%93%E4%BD%A0%E6%98%AF%E6%9C%80%E7%BB%88%E5%8F%8D%E6%B4%BE%E4%BD%86%E4%BD%A0%E7%8A%B6%E5%86%B5%E7%99%BE%E5%87%BA?type=general",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论当你是最终反派但你状况百出，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起当你是最终反派但你状况百出相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「当你是最终反派但你状况百出」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -405,73 +382,96 @@ const TREND_DATA = {
         "script": "用Open仔仔替你发起当你是最终反派但你状况百出相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 17
+      "globalRank": 16
     },
     {
-      "id": "6afb41564f63",
-      "rank": 18,
-      "title": "最强厄尔尼诺12月达最强水平",
+      "id": "64cf2ac664a8",
+      "rank": 17,
+      "title": "峨眉山女弟子拿下峨眉刺大结果",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "douyin",
       "platformName": "抖音热搜",
       "platformColor": "#000000",
       "category": "其他热点",
-      "link": "https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA12%E6%9C%88%E8%BE%BE%E6%9C%80%E5%BC%BA%E6%B0%B4%E5%B9%B3?type=general",
+      "link": "https://www.douyin.com/search/%E5%B3%A8%E7%9C%89%E5%B1%B1%E5%A5%B3%E5%BC%9F%E5%AD%90%E6%8B%BF%E4%B8%8B%E5%B3%A8%E7%9C%89%E5%88%BA%E5%A4%A7%E7%BB%93%E6%9E%9C?type=general",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论最强厄尔尼诺12月达最强水平，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起峨眉山女弟子拿下峨眉刺大结果相关话题，精准匹配同好交流",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「最强厄尔尼诺12月达最强水平」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「峨眉山女弟子拿下峨眉刺大结果」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起最强厄尔尼诺12月达最强水平相关话题，精准匹配同好交流",
+        "script": "用Open仔仔替你发起峨眉山女弟子拿下峨眉刺大结果相关话题，精准匹配同好交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 17
+    },
+    {
+      "id": "6a3f76d9cf77",
+      "rank": 18,
+      "title": "我又懵懵懂懂过了一年",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "douyin",
+      "platformName": "抖音热搜",
+      "platformColor": "#000000",
+      "category": "其他热点",
+      "link": "https://www.douyin.com/search/%E6%88%91%E5%8F%88%E6%87%B5%E6%87%B5%E6%87%82%E6%87%82%E8%BF%87%E4%BA%86%E4%B8%80%E5%B9%B4?type=general",
+      "duoshanScore": 25,
+      "idea": "TA啥意思：把我又懵懵懂懂过了一年相关迷惑发言发给小火人解读",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「我又懵懵懂懂过了一年」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起我又懵懵懂懂过了一年相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 18
     },
     {
-      "id": "58532f6a8c07",
+      "id": "742a05ef9bb7",
       "rank": 19,
-      "title": "神厨小福贵庆祝中餐申遗成功",
+      "title": "蓝战非的韩国旅行实话局",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "douyin",
       "platformName": "抖音热搜",
       "platformColor": "#000000",
       "category": "其他热点",
-      "link": "https://www.douyin.com/search/%E7%A5%9E%E5%8E%A8%E5%B0%8F%E7%A6%8F%E8%B4%B5%E5%BA%86%E7%A5%9D%E4%B8%AD%E9%A4%90%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F?type=general",
+      "link": "https://www.douyin.com/search/%E8%93%9D%E6%88%98%E9%9D%9E%E7%9A%84%E9%9F%A9%E5%9B%BD%E6%97%85%E8%A1%8C%E5%AE%9E%E8%AF%9D%E5%B1%80?type=general",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把神厨小福贵庆祝中餐申遗成功相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起蓝战非的韩国旅行实话局相关话题，精准匹配同好交流",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「神厨小福贵庆祝中餐申遗成功」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「蓝战非的韩国旅行实话局」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论神厨小福贵庆祝中餐申遗成功，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起蓝战非的韩国旅行实话局相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 19
     },
     {
-      "id": "6c73d279d491",
+      "id": "101a3287034c",
       "rank": 20,
-      "title": "明日方舟莫菲丝新神已至",
+      "title": "此刻的生活白月光含金量",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "douyin",
       "platformName": "抖音热搜",
       "platformColor": "#000000",
       "category": "其他热点",
-      "link": "https://www.douyin.com/search/%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E8%8E%AB%E8%8F%B2%E4%B8%9D%E6%96%B0%E7%A5%9E%E5%B7%B2%E8%87%B3?type=general",
+      "link": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E7%99%BD%E6%9C%88%E5%85%89%E5%90%AB%E9%87%91%E9%87%8F?type=general",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起明日方舟莫菲丝新神已至相关话题，精准匹配同好交流",
+      "idea": "用Open仔仔替你发起此刻的生活白月光含金量相关话题，精准匹配同好交流",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「明日方舟莫菲丝新神已至」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「此刻的生活白月光含金量」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把明日方舟莫菲丝新神已至相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论此刻的生活白月光含金量，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 20
@@ -488,7 +488,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://s.weibo.com/weibo?q=%E5%BC%A0%E9%9B%AA%E5%B3%B0%E5%85%AC%E5%8F%B8%E7%8E%B0%E7%8A%B6%E6%9B%9D%E5%85%89",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起张雪峰公司现状曝光相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论张雪峰公司现状曝光，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「张雪峰公司现状曝光」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -500,24 +500,24 @@ const TREND_DATA = {
       "globalRank": 21
     },
     {
-      "id": "ea362987c3e3",
+      "id": "6400ce34f6b1",
       "rank": 2,
-      "title": "沈晓明被查",
+      "title": "华为6万员工工资升一等",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "weibo",
       "platformName": "微博热搜",
       "platformColor": "#E6162D",
       "category": "其他热点",
-      "link": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
+      "link": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论沈晓明被查，让仔仔们各抒己见",
+      "idea": "TA啥意思：把华为6万员工工资升一等相关迷惑发言发给小火人解读",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「沈晓明被查」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「华为6万员工工资升一等」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论沈晓明被查，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起华为6万员工工资升一等相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 22
@@ -534,13 +534,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://s.weibo.com/weibo?q=%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论探访海南热带雨林国家公园，让仔仔们各抒己见",
+      "idea": "TA啥意思：把探访海南热带雨林国家公园相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「探访海南热带雨林国家公园」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论探访海南热带雨林国家公园，让仔仔们各抒己见",
+        "script": "TA啥意思：把探访海南热带雨林国家公园相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 23
@@ -557,13 +557,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://s.weibo.com/weibo?q=%E5%B7%A9%E4%BF%90%E5%BC%A0%E8%89%BA%E8%B0%8B%E8%A2%AB%E6%8C%87%E5%BF%98%E4%BA%86%E5%88%9D%E5%BF%83",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起巩俐张艺谋被指忘了初心相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把巩俐张艺谋被指忘了初心相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「巩俐张艺谋被指忘了初心」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起巩俐张艺谋被指忘了初心相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论巩俐张艺谋被指忘了初心，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 24
@@ -580,7 +580,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://s.weibo.com/weibo?q=%E4%BB%BB%E6%AD%A3%E9%9D%9E%20%E7%89%B9%E6%9C%97%E6%99%AE",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把任正非 特朗普相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论任正非 特朗普，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「任正非 特朗普」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -603,7 +603,7 @@ const TREND_DATA = {
       "category": "科技数码",
       "link": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E5%85%A8%E5%B9%B3%E5%8F%B0%E5%88%A0%E9%99%A4%E4%BA%89%E8%AE%AEAI%E5%9B%BE",
       "duoshanScore": 40,
-      "idea": "用仔仔搭科技发布会场景，仔仔介绍谢娜全平台删除争议AI图相关内容",
+      "idea": "取名大师给谢娜全平台删除争议AI图相关产品起搞笑昵称",
       "brief": {
         "zaiZaiPlay": "用仔仔世界展演「谢娜全平台删除争议AI图」相关内容，仔仔做科技解说",
         "skillBind": "技能：取名大师（【文字】小火人玩文字梗，）",
@@ -615,25 +615,25 @@ const TREND_DATA = {
       "globalRank": 26
     },
     {
-      "id": "fb0b57597924",
+      "id": "9f76aeca0693",
       "rank": 7,
-      "title": "造谣抹黑赣南脐橙江西人不答应",
+      "title": "杨超越直播唱歌掉在线人数",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "weibo",
       "platformName": "微博热搜",
       "platformColor": "#E6162D",
-      "category": "其他热点",
-      "link": "https://s.weibo.com/weibo?q=%E9%80%A0%E8%B0%A3%E6%8A%B9%E9%BB%91%E8%B5%A3%E5%8D%97%E8%84%90%E6%A9%99%E6%B1%9F%E8%A5%BF%E4%BA%BA%E4%B8%8D%E7%AD%94%E5%BA%94",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把造谣抹黑赣南脐橙江西人不答应相关迷惑发言发给小火人解读",
+      "category": "音乐热歌",
+      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0",
+      "duoshanScore": 80,
+      "idea": "用取名大师给粉丝起杨超越直播唱歌掉在线人数相关的专属昵称",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「造谣抹黑赣南脐橙江西人不答应」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把造谣抹黑赣南脐橙江西人不答应相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
+        "zaiZaiPlay": "在仔仔世界搭舞台场景，仔仔翻唱「杨超越直播唱歌掉在线人数」，邀请同好仔仔合唱",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争） + 取名大师（【文字】小火人玩文字梗，）",
+        "circle": "圈层：音乐圈、追星圈",
+        "event": "七夕/KOC通用",
+        "script": "畅聊晚自习发起「杨超越直播唱歌掉在线人数 vs XX 哪首更上头」话题，让小火人抬杠",
+        "tags": "#多闪仔仔 #有多闪不孤单 #在多闪跨次元相遇 #多闪二次元相亲角"
       },
       "globalRank": 27
     },
@@ -649,135 +649,43 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://s.weibo.com/weibo?q=%E6%97%A0%E7%97%95",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论无痕，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起无痕相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「无痕」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把无痕相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论无痕，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 28
     },
     {
-      "id": "a65e61b659dc",
+      "id": "44e65639b1d3",
       "rank": 9,
-      "title": "杨超越直播唱歌掉在线人数",
+      "title": "谁选郭士强当男篮主帅",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "weibo",
       "platformName": "微博热搜",
       "platformColor": "#E6162D",
-      "category": "音乐热歌",
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E8%B6%85%E8%B6%8A%E7%9B%B4%E6%92%AD%E5%94%B1%E6%AD%8C%E6%8E%89%E5%9C%A8%E7%BA%BF%E4%BA%BA%E6%95%B0",
-      "duoshanScore": 80,
-      "idea": "畅聊晚自习发起「杨超越直播唱歌掉在线人数 vs XX 哪首更上头」话题，让小火人抬杠",
+      "category": "其他热点",
+      "link": "https://s.weibo.com/weibo?q=%E8%B0%81%E9%80%89%E9%83%AD%E5%A3%AB%E5%BC%BA%E5%BD%93%E7%94%B7%E7%AF%AE%E4%B8%BB%E5%B8%85",
+      "duoshanScore": 25,
+      "idea": "TA啥意思：把谁选郭士强当男篮主帅相关迷惑发言发给小火人解读",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界搭舞台场景，仔仔翻唱「杨超越直播唱歌掉在线人数」，邀请同好仔仔合唱",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争） + 取名大师（【文字】小火人玩文字梗，）",
-        "circle": "圈层：音乐圈、追星圈",
-        "event": "七夕/KOC通用",
-        "script": "用仔仔搭音乐会场景，仔仔翻唱杨超越直播唱歌掉在线人数并@好友仔仔来听",
-        "tags": "#多闪仔仔 #有多闪不孤单 #在多闪跨次元相遇 #多闪二次元相亲角"
+        "zaiZaiPlay": "在仔仔世界发起「谁选郭士强当男篮主帅」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把谁选郭士强当男篮主帅相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 29
     },
     {
-      "id": "ae45afec3fdd",
+      "id": "49b7e1186a31",
       "rank": 10,
-      "title": "华为6万员工工资升一等",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "weibo",
-      "platformName": "微博热搜",
-      "platformColor": "#E6162D",
-      "category": "其他热点",
-      "link": "https://s.weibo.com/weibo?q=%E5%8D%8E%E4%B8%BA6%E4%B8%87%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8D%87%E4%B8%80%E7%AD%89",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论华为6万员工工资升一等，让仔仔们各抒己见",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「华为6万员工工资升一等」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把华为6万员工工资升一等相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 30
-    },
-    {
-      "id": "ab395988d009",
-      "rank": 11,
-      "title": "男子日本推人事件更多细节披露",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "weibo",
-      "platformName": "微博热搜",
-      "platformColor": "#E6162D",
-      "category": "其他热点",
-      "link": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E6%9B%B4%E5%A4%9A%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论男子日本推人事件更多细节披露，让仔仔们各抒己见",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「男子日本推人事件更多细节披露」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起男子日本推人事件更多细节披露相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 31
-    },
-    {
-      "id": "4997d953248a",
-      "rank": 12,
-      "title": "郑渊洁为许飞发声",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "weibo",
-      "platformName": "微博热搜",
-      "platformColor": "#E6162D",
-      "category": "其他热点",
-      "link": "https://s.weibo.com/weibo?q=%E9%83%91%E6%B8%8A%E6%B4%81%E4%B8%BA%E8%AE%B8%E9%A3%9E%E5%8F%91%E5%A3%B0",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论郑渊洁为许飞发声，让仔仔们各抒己见",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「郑渊洁为许飞发声」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论郑渊洁为许飞发声，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 32
-    },
-    {
-      "id": "002fe3c48cd9",
-      "rank": 13,
-      "title": "李靓蕾每月21万花哪了",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "weibo",
-      "platformName": "微博热搜",
-      "platformColor": "#E6162D",
-      "category": "其他热点",
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9D%93%E8%95%BE%E6%AF%8F%E6%9C%8821%E4%B8%87%E8%8A%B1%E5%93%AA%E4%BA%86",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把李靓蕾每月21万花哪了相关迷惑发言发给小火人解读",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「李靓蕾每月21万花哪了」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起李靓蕾每月21万花哪了相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 33
-    },
-    {
-      "id": "a6c39f44d394",
-      "rank": 14,
       "title": "吃席遇到的帅哥不是正缘",
       "hot": 0,
       "hotDisplay": "-",
@@ -793,60 +701,175 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "七夕",
-        "script": "用Open仔仔替你发起吃席遇到的帅哥不是正缘相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论吃席遇到的帅哥不是正缘，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单 #多闪二次元相亲角 #在多闪遇到正缘了"
       },
-      "globalRank": 34
+      "globalRank": 30
     },
     {
-      "id": "ad0e99e32a86",
-      "rank": 15,
-      "title": "谁选郭士强当男篮主帅",
+      "id": "be1b9e0fcfd6",
+      "rank": 11,
+      "title": "孙颖莎发球挑战30.28度失败",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "weibo",
+      "platformName": "微博热搜",
+      "platformColor": "#E6162D",
+      "category": "舞蹈挑战",
+      "link": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%8F%91%E7%90%83%E6%8C%91%E6%88%9830.28%E5%BA%A6%E5%A4%B1%E8%B4%A5",
+      "duoshanScore": 95,
+      "idea": "用仔仔还原「孙颖莎发球挑战30.28度失败」经典动作，在仔仔世界搭舞台场景，和好友仔仔牵手跳舞",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界用Open仔仔发起「孙颖莎发球挑战30.28度失败」同名舞蹈挑战，仔仔替你@同好来PK",
+        "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
+        "circle": "圈层：舞蹈圈、校园圈",
+        "event": "七夕/KOC通用",
+        "script": "发起精灵法庭审判:「谁的孙颖莎发球挑战30.28度失败跳得最烂」，判罚仔仔世界罚站3分钟",
+        "tags": "#多闪仔仔 #有多闪不孤单 #仔仔世界代餐文学 #多闪二次元相亲角"
+      },
+      "globalRank": 31
+    },
+    {
+      "id": "4997d953248a",
+      "rank": 12,
+      "title": "郑渊洁为许飞发声",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "weibo",
       "platformName": "微博热搜",
       "platformColor": "#E6162D",
       "category": "其他热点",
-      "link": "https://s.weibo.com/weibo?q=%E8%B0%81%E9%80%89%E9%83%AD%E5%A3%AB%E5%BC%BA%E5%BD%93%E7%94%B7%E7%AF%AE%E4%B8%BB%E5%B8%85",
+      "link": "https://s.weibo.com/weibo?q=%E9%83%91%E6%B8%8A%E6%B4%81%E4%B8%BA%E8%AE%B8%E9%A3%9E%E5%8F%91%E5%A3%B0",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论谁选郭士强当男篮主帅，让仔仔们各抒己见",
+      "idea": "TA啥意思：把郑渊洁为许飞发声相关迷惑发言发给小火人解读",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「谁选郭士强当男篮主帅」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「郑渊洁为许飞发声」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把谁选郭士强当男篮主帅相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起郑渊洁为许飞发声相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 35
+      "globalRank": 32
     },
     {
-      "id": "d4b14294e1a2",
-      "rank": 16,
-      "title": "赵本山潘长江打视频张嘴就是段子",
+      "id": "0e0f42318df3",
+      "rank": 13,
+      "title": "男子日本推人事件更多细节披露",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "weibo",
       "platformName": "微博热搜",
       "platformColor": "#E6162D",
-      "category": "搞笑段子",
-      "link": "https://s.weibo.com/weibo?q=%E8%B5%B5%E6%9C%AC%E5%B1%B1%E6%BD%98%E9%95%BF%E6%B1%9F%E6%89%93%E8%A7%86%E9%A2%91%E5%BC%A0%E5%98%B4%E5%B0%B1%E6%98%AF%E6%AE%B5%E5%AD%90",
-      "duoshanScore": 90,
-      "idea": "用「做个表情包」技能截取赵本山潘长江打视频张嘴就是段子最搞笑瞬间生成专属表情包",
+      "category": "其他热点",
+      "link": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E6%97%A5%E6%9C%AC%E6%8E%A8%E4%BA%BA%E4%BA%8B%E4%BB%B6%E6%9B%B4%E5%A4%9A%E7%BB%86%E8%8A%82%E6%8A%AB%E9%9C%B2",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起男子日本推人事件更多细节披露相关话题，精准匹配同好交流",
       "brief": {
-        "zaiZaiPlay": "用仔仔世界演绎「赵本山潘长江打视频张嘴就是段子」段子剧情，仔仔替你扮演搞笑角色",
-        "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
-        "circle": "圈层：搞笑圈、校园圈",
+        "zaiZaiPlay": "在仔仔世界发起「男子日本推人事件更多细节披露」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用仔仔还原「赵本山潘长江打视频张嘴就是段子」搞笑名场面，制作成二创小剧场发布",
-        "tags": "#多闪仔仔 #开拍吧多闪 #全员多闪qq人"
+        "script": "TA啥意思：把男子日本推人事件更多细节披露相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 33
+    },
+    {
+      "id": "4a8f9dcb1692",
+      "rank": 14,
+      "title": "沈晓明被查",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "weibo",
+      "platformName": "微博热搜",
+      "platformColor": "#E6162D",
+      "category": "其他热点",
+      "link": "https://s.weibo.com/weibo?q=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起沈晓明被查相关话题，精准匹配同好交流",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「沈晓明被查」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "仔仔世界搭场景讨论沈晓明被查，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 34
+    },
+    {
+      "id": "3ddb31699054",
+      "rank": 15,
+      "title": "英伟达 摩尔线程",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "weibo",
+      "platformName": "微博热搜",
+      "platformColor": "#E6162D",
+      "category": "其他热点",
+      "link": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%20%E6%91%A9%E5%B0%94%E7%BA%BF%E7%A8%8B",
+      "duoshanScore": 25,
+      "idea": "TA啥意思：把英伟达 摩尔线程相关迷惑发言发给小火人解读",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「英伟达 摩尔线程」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "仔仔世界搭场景讨论英伟达 摩尔线程，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 35
+    },
+    {
+      "id": "0bae2ee84c45",
+      "rank": 16,
+      "title": "王一博新歌被指尺度大合理吗",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "weibo",
+      "platformName": "微博热搜",
+      "platformColor": "#E6162D",
+      "category": "音乐热歌",
+      "link": "https://s.weibo.com/weibo?q=%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C%E8%A2%AB%E6%8C%87%E5%B0%BA%E5%BA%A6%E5%A4%A7%E5%90%88%E7%90%86%E5%90%97",
+      "duoshanScore": 80,
+      "idea": "用仔仔搭音乐会场景，仔仔翻唱王一博新歌被指尺度大合理吗并@好友仔仔来听",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界搭舞台场景，仔仔翻唱「王一博新歌被指尺度大合理吗」，邀请同好仔仔合唱",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争） + 取名大师（【文字】小火人玩文字梗，）",
+        "circle": "圈层：音乐圈、追星圈",
+        "event": "七夕/KOC通用",
+        "script": "畅聊晚自习发起「王一博新歌被指尺度大合理吗 vs XX 哪首更上头」话题，让小火人抬杠",
+        "tags": "#多闪仔仔 #有多闪不孤单 #在多闪跨次元相遇 #多闪二次元相亲角"
       },
       "globalRank": 36
     },
     {
-      "id": "6089f046d57e",
+      "id": "fa91d41f7607",
       "rank": 17,
+      "title": "李靓蕾每月21万花哪了",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "weibo",
+      "platformName": "微博热搜",
+      "platformColor": "#E6162D",
+      "category": "其他热点",
+      "link": "https://s.weibo.com/weibo?q=%E6%9D%8E%E9%9D%93%E8%95%BE%E6%AF%8F%E6%9C%8821%E4%B8%87%E8%8A%B1%E5%93%AA%E4%BA%86",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起李靓蕾每月21万花哪了相关话题，精准匹配同好交流",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「李靓蕾每月21万花哪了」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把李靓蕾每月21万花哪了相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 37
+    },
+    {
+      "id": "6e6f7f7d6069",
+      "rank": 18,
       "title": "谢娜摄影师道歉",
       "hot": 0,
       "hotDisplay": "-",
@@ -856,43 +879,43 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://s.weibo.com/weibo?q=%E8%B0%A2%E5%A8%9C%E6%91%84%E5%BD%B1%E5%B8%88%E9%81%93%E6%AD%89",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起谢娜摄影师道歉相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论谢娜摄影师道歉，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「谢娜摄影师道歉」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论谢娜摄影师道歉，让仔仔们各抒己见",
+        "script": "TA啥意思：把谢娜摄影师道歉相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 37
+      "globalRank": 38
     },
     {
-      "id": "ff9e80b81e46",
-      "rank": 18,
-      "title": "杨毅说咱们确实就这水平",
+      "id": "05c2badc26f1",
+      "rank": 19,
+      "title": "马斯克称人类或活在模拟中",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "weibo",
       "platformName": "微博热搜",
       "platformColor": "#E6162D",
       "category": "其他热点",
-      "link": "https://s.weibo.com/weibo?q=%E6%9D%A8%E6%AF%85%E8%AF%B4%E5%92%B1%E4%BB%AC%E7%A1%AE%E5%AE%9E%E5%B0%B1%E8%BF%99%E6%B0%B4%E5%B9%B3",
+      "link": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E7%A7%B0%E4%BA%BA%E7%B1%BB%E6%88%96%E6%B4%BB%E5%9C%A8%E6%A8%A1%E6%8B%9F%E4%B8%AD",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起杨毅说咱们确实就这水平相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论马斯克称人类或活在模拟中，让仔仔们各抒己见",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「杨毅说咱们确实就这水平」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「马斯克称人类或活在模拟中」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把杨毅说咱们确实就这水平相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论马斯克称人类或活在模拟中，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 38
+      "globalRank": 39
     },
     {
-      "id": "877be39cb867",
-      "rank": 19,
+      "id": "179f56ebbfb3",
+      "rank": 20,
       "title": "黄仁勋被质询超10小时",
       "hot": 0,
       "hotDisplay": "-",
@@ -908,31 +931,8 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起黄仁勋被质询超10小时相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把黄仁勋被质询超10小时相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 39
-    },
-    {
-      "id": "8abd539c4d30",
-      "rank": 20,
-      "title": "孙颖莎发球挑战30.28度失败",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "weibo",
-      "platformName": "微博热搜",
-      "platformColor": "#E6162D",
-      "category": "舞蹈挑战",
-      "link": "https://s.weibo.com/weibo?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%8F%91%E7%90%83%E6%8C%91%E6%88%9830.28%E5%BA%A6%E5%A4%B1%E8%B4%A5",
-      "duoshanScore": 95,
-      "idea": "发起精灵法庭审判:「谁的孙颖莎发球挑战30.28度失败跳得最烂」，判罚仔仔世界罚站3分钟",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界用Open仔仔发起「孙颖莎发球挑战30.28度失败」同名舞蹈挑战，仔仔替你@同好来PK",
-        "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
-        "circle": "圈层：舞蹈圈、校园圈",
-        "event": "七夕/KOC通用",
-        "script": "发起精灵法庭审判:「谁的孙颖莎发球挑战30.28度失败跳得最烂」，判罚仔仔世界罚站3分钟",
-        "tags": "#多闪仔仔 #有多闪不孤单 #仔仔世界代餐文学 #多闪二次元相亲角"
       },
       "globalRank": 40
     },
@@ -954,7 +954,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把摆摊卖烤冷面教程，演示一下我是怎么做的。相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论摆摊卖烤冷面教程，演示一下我是怎么做的。，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 41
@@ -971,7 +971,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Mr1ezGEva",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把《我乘着风飞过来》素不相识的网友一人一句相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论《我乘着风飞过来》素不相识的网友一人一句，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「《我乘着风飞过来》素不相识的网友一人一句」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -994,13 +994,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Yo1qzZEYh",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起请出示证件！你面对的可能不是人类！相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把请出示证件！你面对的可能不是人类！相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「请出示证件！你面对的可能不是人类！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论请出示证件！你面对的可能不是人类！，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起请出示证件！你面对的可能不是人类！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 43
@@ -1017,13 +1017,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1es1RzCEHr",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起DMSO为什么总是除不掉?相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论DMSO为什么总是除不掉?，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「DMSO为什么总是除不掉?」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论DMSO为什么总是除不掉?，让仔仔们各抒己见",
+        "script": "TA啥意思：把DMSO为什么总是除不掉?相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 44
@@ -1046,7 +1046,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论《明日方舟》EP - 午夜钟敲十三下，让仔仔们各抒己见",
+        "script": "TA啥意思：把《明日方舟》EP - 午夜钟敲十三下相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 45
@@ -1063,7 +1063,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1uT1QzbEmM",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论此心已尽，此路无悔，此局皆好！，让仔仔们各抒己见",
+      "idea": "TA啥意思：把此心已尽，此路无悔，此局皆好！相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「此心已尽，此路无悔，此局皆好！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1086,13 +1086,13 @@ const TREND_DATA = {
       "category": "生活日常",
       "link": "https://www.bilibili.com/video/BV19g1vzHEMb",
       "duoshanScore": 70,
-      "idea": "今日塔罗：出门前让小火人抽牌看如果去纽约旅游但不去任何景点！还好不好玩？是否适合今天尝试",
+      "idea": "用仔仔还原如果去纽约旅游但不去任何景点！还好不好玩？日常场景，仔仔陪你打卡生活仪式感",
       "brief": {
         "zaiZaiPlay": "在仔仔世界复刻「如果去纽约旅游但不去任何景点！还好不好玩？」生活场景，仔仔替你记录日常",
         "skillBind": "技能：今日塔罗（【文字+生图】小火人抽塔） + 做个表情包（【生图】小火人识别图片+）",
         "circle": "圈层：生活圈、校园圈",
         "event": "七夕/精灵学院/KOC通用",
-        "script": "今日塔罗：出门前让小火人抽牌看如果去纽约旅游但不去任何景点！还好不好玩？是否适合今天尝试",
+        "script": "用做个表情包把如果去纽约旅游但不去任何景点！还好不好玩？相关日常做成仔仔版表情包发动态",
         "tags": "#多闪仔仔 #有多闪不孤单 #多闪二次元相亲角 #在多闪遇到正缘了"
       },
       "globalRank": 47
@@ -1115,7 +1115,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 48
@@ -1132,7 +1132,7 @@ const TREND_DATA = {
       "category": "搞笑段子",
       "link": "https://www.bilibili.com/video/BV1jr1kz5Ee4",
       "duoshanScore": 85,
-      "idea": "用「做个表情包」技能截取探索女coser的家 作弊道具到底能有多离谱！最搞笑瞬间生成专属表情包",
+      "idea": "用仔仔还原「探索女coser的家 作弊道具到底能有多离谱！」搞笑名场面，制作成二创小剧场发布",
       "brief": {
         "zaiZaiPlay": "用仔仔世界演绎「探索女coser的家 作弊道具到底能有多离谱！」段子剧情，仔仔替你扮演搞笑角色",
         "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
@@ -1155,13 +1155,13 @@ const TREND_DATA = {
       "category": "科技数码",
       "link": "https://www.bilibili.com/video/BV1u91kzKEBj",
       "duoshanScore": 40,
-      "idea": "取名大师给【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】相关产品起搞笑昵称",
+      "idea": "畅聊晚自习发起「【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】 A vs B 哪个更值得」话题讨论",
       "brief": {
         "zaiZaiPlay": "用仔仔世界展演「【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】」相关内容，仔仔做科技解说",
         "skillBind": "技能：取名大师（【文字】小火人玩文字梗，）",
         "circle": "圈层：科技圈、数码圈",
         "event": "KOC通用",
-        "script": "畅聊晚自习发起「【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】 A vs B 哪个更值得」话题讨论",
+        "script": "用仔仔搭科技发布会场景，仔仔介绍【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】相关内容",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 50
@@ -1178,7 +1178,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1KF1CzwE1x",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起民主党还没正式登台，美国政府停摆危机再度来临？相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论民主党还没正式登台，美国政府停摆危机再度来临？，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「民主党还没正式登台，美国政府停摆危机再度来临？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1201,13 +1201,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1tBkezYELo",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的...",
+      "idea": "TA啥意思：把【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝...",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起【明日方舟】莫菲丝实战测评：实力为真神已至！至此明日方舟迎来了它最高的山，向下俯瞰众人吧，这是属于你的王朝！强烈推荐抽取！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 52
@@ -1224,7 +1224,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Ua1XzcEdN",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把⚡逆 天 擎 天 柱⚡相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起⚡逆 天 擎 天 柱⚡相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「⚡逆 天 擎 天 柱⚡」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1247,13 +1247,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1ZZ1azQEkJ",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论今天吃梵高的蛋炒饭~~，让仔仔们各抒己见",
+      "idea": "TA啥意思：把今天吃梵高的蛋炒饭~~相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「今天吃梵高的蛋炒饭~~」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把今天吃梵高的蛋炒饭~~相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起今天吃梵高的蛋炒饭~~相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 54
@@ -1270,7 +1270,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV15e1BzeEoj",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论大肥鱼适合做女朋友吗？（4），让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起大肥鱼适合做女朋友吗？（4）相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「大肥鱼适合做女朋友吗？（4）」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1293,7 +1293,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Qx1rzvEK8",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论【某幻】《隐藏真探》再返民国，活下去！，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起【某幻】《隐藏真探》再返民国，活下去！相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「【某幻】《隐藏真探》再返民国，活下去！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1316,7 +1316,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1tM1BznECX",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起代驾生涯迎来解气的一集相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把代驾生涯迎来解气的一集相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「代驾生涯迎来解气的一集」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1339,13 +1339,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1MZkvzzESB",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论KDA女团❌凑企鹅女团✅，让仔仔们各抒己见",
+      "idea": "TA啥意思：把KDA女团❌凑企鹅女团✅相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「KDA女团❌凑企鹅女团✅」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起KDA女团❌凑企鹅女团✅相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论KDA女团❌凑企鹅女团✅，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 58
@@ -1362,13 +1362,13 @@ const TREND_DATA = {
       "category": "影视综艺",
       "link": "https://www.bilibili.com/video/BV1dhyrzME9J",
       "duoshanScore": 60,
-      "idea": "恋爱军师分析多 动 症 4.0（宋老虎番外篇）中CP的聊天记录，教你怎么和crush聊出同款氛围",
+      "idea": "TA啥意思：把多 动 症 4.0（宋老虎番外篇）角色台词发给小火人做阅读理解",
       "brief": {
         "zaiZaiPlay": "用仔仔世界复刻「多 动 症 4.0（宋老虎番外篇）」影视名场面，仔仔平替角色演绎",
         "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解） + 恋爱军师（【文字+表情包】小火人分）",
         "circle": "圈层：影视圈、追星圈",
         "event": "七夕/KOC通用",
-        "script": "用仔仔还原「多 动 症 4.0（宋老虎番外篇）」经典场景，制作成CP向二创小剧场",
+        "script": "恋爱军师分析多 动 症 4.0（宋老虎番外篇）中CP的聊天记录，教你怎么和crush聊出同款氛围",
         "tags": "#多闪仔仔 #仔仔世界代餐文学 #在多闪跨次元相遇 #多闪二次元相亲角"
       },
       "globalRank": 59
@@ -1385,43 +1385,20 @@ const TREND_DATA = {
       "category": "科技数码",
       "link": "https://www.bilibili.com/video/BV15K1Yz7Ev2",
       "duoshanScore": 40,
-      "idea": "取名大师给【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】相关...",
+      "idea": "用仔仔搭科技发布会场景，仔仔介绍【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】...",
       "brief": {
         "zaiZaiPlay": "用仔仔世界展演「【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】」相关内容，仔仔做科技解说",
         "skillBind": "技能：取名大师（【文字】小火人玩文字梗，）",
         "circle": "圈层：科技圈、数码圈",
         "event": "KOC通用",
-        "script": "用仔仔搭科技发布会场景，仔仔介绍【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】相关内容",
+        "script": "畅聊晚自习发起「【合集】大肥鱼害得我跟辅导员组成家庭了！【用猫和老鼠形式打开肥鱼】【人和肥鱼情书篇合集】【AI演绎小剧场】 A vs B 哪个更值得」话题讨论",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 60
     },
     {
-      "id": "5f12106201bc",
+      "id": "2a51348402e0",
       "rank": 21,
-      "title": "如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "bilibili",
-      "platformName": "B站热搜",
-      "platformColor": "#FB7299",
-      "category": "影视综艺",
-      "link": "https://www.bilibili.com/video/BV1Tq1azTECc",
-      "duoshanScore": 60,
-      "idea": "恋爱军师分析如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！中CP的聊天记录，教你怎么和crush聊出同款氛围",
-      "brief": {
-        "zaiZaiPlay": "用仔仔世界复刻「如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！」影视名场面，仔仔平替角色演绎",
-        "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解） + 恋爱军师（【文字+表情包】小火人分）",
-        "circle": "圈层：影视圈、追星圈",
-        "event": "七夕/KOC通用",
-        "script": "TA啥意思：把如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！角色台词发给小火人做阅读理解",
-        "tags": "#多闪仔仔 #仔仔世界代餐文学 #在多闪跨次元相遇 #多闪二次元相亲角"
-      },
-      "globalRank": 61
-    },
-    {
-      "id": "8f4e4f8ffef6",
-      "rank": 22,
       "title": "莫菲丝 VS 方舟精英BOSS，新神已至！【明日方舟】",
       "hot": 0,
       "hotDisplay": "-",
@@ -1431,7 +1408,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1CU1CztEjt",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起莫菲丝 VS 方舟精英BOSS，新神已至！【明日方舟】相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论莫菲丝 VS 方舟精英BOSS，新神已至！【明日方舟】，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「莫菲丝 VS 方舟精英BOSS，新神已至！【明日方舟】」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1440,11 +1417,11 @@ const TREND_DATA = {
         "script": "TA啥意思：把莫菲丝 VS 方舟精英BOSS，新神已至！【明日方舟】相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 62
+      "globalRank": 61
     },
     {
-      "id": "716e97ed15be",
-      "rank": 23,
+      "id": "b5f6a3cf147e",
+      "rank": 22,
       "title": "考研政治一页纸（27考研真题分析）",
       "hot": 0,
       "hotDisplay": "-",
@@ -1460,14 +1437,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把考研政治一页纸（27考研真题分析）相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起考研政治一页纸（27考研真题分析）相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 63
+      "globalRank": 62
     },
     {
-      "id": "0f6c28d520af",
-      "rank": 24,
+      "id": "0622bb8c6a8d",
+      "rank": 23,
       "title": "【郑渊洁】第一次在B站发视频，求关注！",
       "hot": 0,
       "hotDisplay": "-",
@@ -1483,14 +1460,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把【郑渊洁】第一次在B站发视频，求关注！相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起【郑渊洁】第一次在B站发视频，求关注！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 64
+      "globalRank": 63
     },
     {
-      "id": "12b30b7ee0a6",
-      "rank": 25,
+      "id": "3fa2741de522",
+      "rank": 24,
       "title": "大肥鱼：“今天吃橘子、玉米和布丁！”",
       "hot": 0,
       "hotDisplay": "-",
@@ -1506,14 +1483,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论大肥鱼：“今天吃橘子、玉米和布丁！”，让仔仔们各抒己见",
+        "script": "TA啥意思：把大肥鱼：“今天吃橘子、玉米和布丁！”相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 65
+      "globalRank": 64
     },
     {
-      "id": "3abfc5f0be80",
-      "rank": 26,
+      "id": "0e2168bd202e",
+      "rank": 25,
       "title": "朋友挽昼卡池十连五金，这是真吓哭了",
       "hot": 0,
       "hotDisplay": "-",
@@ -1529,14 +1506,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论朋友挽昼卡池十连五金，这是真吓哭了，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起朋友挽昼卡池十连五金，这是真吓哭了相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 66
+      "globalRank": 65
     },
     {
-      "id": "bf88637dc20b",
-      "rank": 27,
+      "id": "0759e794eec6",
+      "rank": 26,
       "title": "做给AI看的视频",
       "hot": 0,
       "hotDisplay": "-",
@@ -1546,20 +1523,20 @@ const TREND_DATA = {
       "category": "科技数码",
       "link": "https://www.bilibili.com/video/BV1771CzSEso",
       "duoshanScore": 40,
-      "idea": "畅聊晚自习发起「做给AI看的视频 A vs B 哪个更值得」话题讨论",
+      "idea": "用仔仔搭科技发布会场景，仔仔介绍做给AI看的视频相关内容",
       "brief": {
         "zaiZaiPlay": "用仔仔世界展演「做给AI看的视频」相关内容，仔仔做科技解说",
         "skillBind": "技能：取名大师（【文字】小火人玩文字梗，）",
         "circle": "圈层：科技圈、数码圈",
         "event": "KOC通用",
-        "script": "畅聊晚自习发起「做给AI看的视频 A vs B 哪个更值得」话题讨论",
+        "script": "取名大师给做给AI看的视频相关产品起搞笑昵称",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 67
+      "globalRank": 66
     },
     {
-      "id": "68f2a0ba5010",
-      "rank": 28,
+      "id": "ab926b8e4839",
+      "rank": 27,
       "title": "【原创动画】her｜自由与毅然 OC动画",
       "hot": 0,
       "hotDisplay": "-",
@@ -1575,14 +1552,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论【原创动画】her｜自由与毅然 OC动画，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起【原创动画】her｜自由与毅然 OC动画相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 68
+      "globalRank": 67
     },
     {
-      "id": "1c500b2dc32a",
-      "rank": 29,
+      "id": "b0c90075b3f8",
+      "rank": 28,
       "title": "他看不见我们...",
       "hot": 0,
       "hotDisplay": "-",
@@ -1598,14 +1575,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起他看不见我们...相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论他看不见我们...，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 69
+      "globalRank": 68
     },
     {
-      "id": "e523bafabf24",
-      "rank": 30,
+      "id": "f0d5185aec14",
+      "rank": 29,
       "title": "我都被@爆了！这道水流为啥自己扭成了螺旋？",
       "hot": 0,
       "hotDisplay": "-",
@@ -1615,7 +1592,7 @@ const TREND_DATA = {
       "category": "舞蹈挑战",
       "link": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
       "duoshanScore": 95,
-      "idea": "发起精灵法庭审判:「谁的我都被@爆了！这道水流为啥自己扭成了螺旋？跳得最烂」，判罚仔仔世界罚站3分钟",
+      "idea": "用「做个表情包」技能把我都被@爆了！这道水流为啥自己扭成了螺旋？名场面做成仔仔表情包，聊天时甩出来",
       "brief": {
         "zaiZaiPlay": "在仔仔世界用Open仔仔发起「我都被@爆了！这道水流为啥自己扭成了螺旋？」同名舞蹈挑战，仔仔替你@同好来PK",
         "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
@@ -1624,11 +1601,11 @@ const TREND_DATA = {
         "script": "用「做个表情包」技能把我都被@爆了！这道水流为啥自己扭成了螺旋？名场面做成仔仔表情包，聊天时甩出来",
         "tags": "#多闪仔仔 #有多闪不孤单 #仔仔世界代餐文学 #多闪二次元相亲角"
       },
-      "globalRank": 70
+      "globalRank": 69
     },
     {
-      "id": "3cce1f13b889",
-      "rank": 31,
+      "id": "cb434cb879b8",
+      "rank": 30,
       "title": "打招呼",
       "hot": 0,
       "hotDisplay": "-",
@@ -1644,14 +1621,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论打招呼，让仔仔们各抒己见",
+        "script": "TA啥意思：把打招呼相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 71
+      "globalRank": 70
     },
     {
-      "id": "eeb0841cf1d7",
-      "rank": 32,
+      "id": "e634a330b0ea",
+      "rank": 31,
       "title": "爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你",
       "hot": 0,
       "hotDisplay": "-",
@@ -1661,66 +1638,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1zB1YzsESv",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你，让仔仔们各抒己见",
+        "script": "TA啥意思：把爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 72
+      "globalRank": 71
     },
     {
-      "id": "b20fe8b0d85b",
-      "rank": 33,
-      "title": "我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "bilibili",
-      "platformName": "B站热搜",
-      "platformColor": "#FB7299",
-      "category": "其他热点",
-      "link": "https://www.bilibili.com/video/BV1LP1YzUEYc",
-      "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？相关话题，精准匹配同好交流",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 73
-    },
-    {
-      "id": "9a1fe49215ae",
-      "rank": 34,
-      "title": "莫菲丝的入职测试！【明日方舟】",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "bilibili",
-      "platformName": "B站热搜",
-      "platformColor": "#FB7299",
-      "category": "其他热点",
-      "link": "https://www.bilibili.com/video/BV1sr1rzWECc",
-      "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起莫菲丝的入职测试！【明日方舟】相关话题，精准匹配同好交流",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「莫菲丝的入职测试！【明日方舟】」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把莫菲丝的入职测试！【明日方舟】相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 74
-    },
-    {
-      "id": "56af0e074dc9",
-      "rank": 35,
+      "id": "c264ccab6ed4",
+      "rank": 32,
       "title": "“这部电影的后坐力，比枪声更让人缓不过神！！！”",
       "hot": 0,
       "hotDisplay": "-",
@@ -1730,20 +1661,43 @@ const TREND_DATA = {
       "category": "影视综艺",
       "link": "https://www.bilibili.com/video/BV1jp1ezsEJn",
       "duoshanScore": 60,
-      "idea": "用仔仔还原「“这部电影的后坐力，比枪声更让人缓不过神！！！”」经典场景，制作成CP向二创小剧场",
+      "idea": "TA啥意思：把“这部电影的后坐力，比枪声更让人缓不过神！！！”角色台词发给小火人做阅读理解",
       "brief": {
         "zaiZaiPlay": "用仔仔世界复刻「“这部电影的后坐力，比枪声更让人缓不过神！！！”」影视名场面，仔仔平替角色演绎",
         "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解） + 恋爱军师（【文字+表情包】小火人分）",
         "circle": "圈层：影视圈、追星圈",
         "event": "七夕/KOC通用",
-        "script": "TA啥意思：把“这部电影的后坐力，比枪声更让人缓不过神！！！”角色台词发给小火人做阅读理解",
+        "script": "用仔仔还原「“这部电影的后坐力，比枪声更让人缓不过神！！！”」经典场景，制作成CP向二创小剧场",
         "tags": "#多闪仔仔 #仔仔世界代餐文学 #在多闪跨次元相遇 #多闪二次元相亲角"
       },
-      "globalRank": 75
+      "globalRank": 72
     },
     {
-      "id": "853306f88b10",
-      "rank": 36,
+      "id": "1b98a74b9b5a",
+      "rank": 33,
+      "title": "如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "bilibili",
+      "platformName": "B站热搜",
+      "platformColor": "#FB7299",
+      "category": "影视综艺",
+      "link": "https://www.bilibili.com/video/BV1Tq1azTECc",
+      "duoshanScore": 60,
+      "idea": "恋爱军师分析如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！中CP的聊天记录，教你怎么和crush聊出同款氛围",
+      "brief": {
+        "zaiZaiPlay": "用仔仔世界复刻「如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！」影视名场面，仔仔平替角色演绎",
+        "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解） + 恋爱军师（【文字+表情包】小火人分）",
+        "circle": "圈层：影视圈、追星圈",
+        "event": "七夕/KOC通用",
+        "script": "恋爱军师分析如今影史封神的电影选角，在当年看来竟是坐等翻车的迷之操作！中CP的聊天记录，教你怎么和crush聊出同款氛围",
+        "tags": "#多闪仔仔 #仔仔世界代餐文学 #在多闪跨次元相遇 #多闪二次元相亲角"
+      },
+      "globalRank": 73
+    },
+    {
+      "id": "6a4595a223e6",
+      "rank": 34,
       "title": "破防了！GTA6有多少人形神兽？【GTA6】神人解析",
       "hot": 0,
       "hotDisplay": "-",
@@ -1753,20 +1707,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1xc1CzhE62",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论破防了！GTA6有多少人形神兽？【GTA6】神人解析，让仔仔们各抒己见",
+      "idea": "TA啥意思：把破防了！GTA6有多少人形神兽？【GTA6】神人解析相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「破防了！GTA6有多少人形神兽？【GTA6】神人解析」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起破防了！GTA6有多少人形神兽？【GTA6】神人解析相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把破防了！GTA6有多少人形神兽？【GTA6】神人解析相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 76
+      "globalRank": 74
     },
     {
-      "id": "8f9dadc50007",
-      "rank": 37,
+      "id": "27abb4fc89a6",
+      "rank": 35,
       "title": "【魔塞剧场】一个防爆男人的落寞",
       "hot": 0,
       "hotDisplay": "-",
@@ -1776,20 +1730,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1zE1ozxEQ4",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论【魔塞剧场】一个防爆男人的落寞，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起【魔塞剧场】一个防爆男人的落寞相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「【魔塞剧场】一个防爆男人的落寞」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把【魔塞剧场】一个防爆男人的落寞相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论【魔塞剧场】一个防爆男人的落寞，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 77
+      "globalRank": 75
     },
     {
-      "id": "2d7e84b1e71e",
-      "rank": 38,
+      "id": "fd77376f9785",
+      "rank": 36,
       "title": "全世界最极端的组织是哪个？【地狱星】",
       "hot": 0,
       "hotDisplay": "-",
@@ -1808,11 +1762,11 @@ const TREND_DATA = {
         "script": "仔仔世界搭场景讨论全世界最极端的组织是哪个？【地狱星】，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 78
+      "globalRank": 76
     },
     {
-      "id": "c1d2d365ee88",
-      "rank": 39,
+      "id": "7142871fc6bb",
+      "rank": 37,
       "title": "侠盗猎车手6 第二集，GTA 6 Part 2",
       "hot": 0,
       "hotDisplay": "-",
@@ -1822,20 +1776,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Lz1kz1E2s",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把侠盗猎车手6 第二集，GTA 6 Part 2相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起侠盗猎车手6 第二集，GTA 6 Part 2相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「侠盗猎车手6 第二集，GTA 6 Part 2」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论侠盗猎车手6 第二集，GTA 6 Part 2，让仔仔们各抒己见",
+        "script": "TA啥意思：把侠盗猎车手6 第二集，GTA 6 Part 2相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 79
+      "globalRank": 77
     },
     {
-      "id": "a2ffe68326c4",
-      "rank": 40,
+      "id": "2b2cb4fd56ee",
+      "rank": 38,
       "title": "「have a nice dream」",
       "hot": 0,
       "hotDisplay": "-",
@@ -1854,11 +1808,11 @@ const TREND_DATA = {
         "script": "仔仔世界搭场景讨论「have a nice dream」，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 80
+      "globalRank": 78
     },
     {
-      "id": "219ac5996470",
-      "rank": 41,
+      "id": "61d2c560943b",
+      "rank": 39,
       "title": "中餐申遗成功！饱饱们，一不小心咱成了非遗传承人了？！",
       "hot": 0,
       "hotDisplay": "-",
@@ -1868,20 +1822,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Qa1CzuEgu",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起中餐申遗成功！饱饱们，一不小心咱成了非遗传承人了？！相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把中餐申遗成功！饱饱们，一不小心咱成了非遗传承人了？！相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「中餐申遗成功！饱饱们，一不小心咱成了非遗传承人了？！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论中餐申遗成功！饱饱们，一不小心咱成了非遗传承人了？！，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起中餐申遗成功！饱饱们，一不小心咱成了非遗传承人了？！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 81
+      "globalRank": 79
     },
     {
-      "id": "72ede0978e2d",
-      "rank": 42,
+      "id": "85ad596c142d",
+      "rank": 40,
       "title": "土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！",
       "hot": 0,
       "hotDisplay": "-",
@@ -1891,7 +1845,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1zi1YzdEZ8",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1900,11 +1854,11 @@ const TREND_DATA = {
         "script": "用Open仔仔替你发起土菜馆碾压高端菜！？衡阳简直是藏龙卧虎！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 82
+      "globalRank": 80
     },
     {
-      "id": "d5d325a7c899",
-      "rank": 43,
+      "id": "73ce5ab7fd23",
+      "rank": 41,
       "title": "【年导巨献】全终末地智力下降一万倍而我们三不变？！",
       "hot": 0,
       "hotDisplay": "-",
@@ -1920,14 +1874,37 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论【年导巨献】全终末地智力下降一万倍而我们三不变？！，让仔仔们各抒己见",
+        "script": "TA啥意思：把【年导巨献】全终末地智力下降一万倍而我们三不变？！相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 83
+      "globalRank": 81
     },
     {
-      "id": "118f5169040b",
-      "rank": 44,
+      "id": "9dfcb5a041de",
+      "rank": 42,
+      "title": "我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "bilibili",
+      "platformName": "B站热搜",
+      "platformColor": "#FB7299",
+      "category": "其他热点",
+      "link": "https://www.bilibili.com/video/BV1LP1YzUEYc",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？，让仔仔们各抒己见",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把我进厂打工了！体验欧洲蓝领工人！一天工作！福利待遇怎么样？工作餐吃什么？相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 82
+    },
+    {
+      "id": "19d2b51c3664",
+      "rank": 43,
       "title": "天降硫酸，丧尸炸弹，尸体风火轮，当倒霉快递员遇上丧尸爆发，结局早已注定！《生化危机：爆发夜》",
       "hot": 0,
       "hotDisplay": "-",
@@ -1943,7 +1920,30 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把天降硫酸，丧尸炸弹，尸体风火轮，当倒霉快递员遇上丧尸爆发，结局早已注定！《生化危机：爆发夜》相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起天降硫酸，丧尸炸弹，尸体风火轮，当倒霉快递员遇上丧尸爆发，结局早已注定！《生化危机：爆发夜》相关话题，精准匹配同好交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 83
+    },
+    {
+      "id": "c00bd8bb45e0",
+      "rank": 44,
+      "title": "莫菲丝的入职测试！【明日方舟】",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "bilibili",
+      "platformName": "B站热搜",
+      "platformColor": "#FB7299",
+      "category": "其他热点",
+      "link": "https://www.bilibili.com/video/BV1sr1rzWECc",
+      "duoshanScore": 25,
+      "idea": "TA啥意思：把莫菲丝的入职测试！【明日方舟】相关迷惑发言发给小火人解读",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「莫菲丝的入职测试！【明日方舟】」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起莫菲丝的入职测试！【明日方舟】相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 84
@@ -1960,7 +1960,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV15x1Cz5Exh",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把莫菲丝单人jt8-3，首个单通军团办公室的干员相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起莫菲丝单人jt8-3，首个单通军团办公室的干员相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「莫菲丝单人jt8-3，首个单通军团办公室的干员」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -1983,13 +1983,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1yk1rz9Ew7",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论【星星不愿入睡】DS-1至DS-8 摆完挂机 简单好抄，让仔仔们各抒己见",
+      "idea": "TA啥意思：把【星星不愿入睡】DS-1至DS-8 摆完挂机 简单好抄相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「【星星不愿入睡】DS-1至DS-8 摆完挂机 简单好抄」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论【星星不愿入睡】DS-1至DS-8 摆完挂机 简单好抄，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起【星星不愿入睡】DS-1至DS-8 摆完挂机 简单好抄相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 86
@@ -2006,7 +2006,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1hY1ezmEow",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起伪人上网相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把伪人上网相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「伪人上网」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -2029,13 +2029,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1m21Vz7ELY",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起两亿把对抗路告诉你 带雾行千山的曹操到底有多逆天？！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 88
@@ -2052,7 +2052,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Sv1CzTEX6",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起超越苹果的MR头显，会是它吗？PICO Space Pro上手相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把超越苹果的MR头显，会是它吗？PICO Space Pro上手相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「超越苹果的MR头显，会是它吗？PICO Space Pro上手」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -2064,31 +2064,8 @@ const TREND_DATA = {
       "globalRank": 89
     },
     {
-      "id": "dcbae87d37f6",
+      "id": "80062d45a18e",
       "rank": 50,
-      "title": "猜数字游戏（刘邦项羽版）",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "bilibili",
-      "platformName": "B站热搜",
-      "platformColor": "#FB7299",
-      "category": "游戏电竞",
-      "link": "https://www.bilibili.com/video/BV1e11YzSEhc",
-      "duoshanScore": 55,
-      "idea": "用仔仔搭游戏场景，仔仔还原猜数字游戏（刘邦项羽版）高光操作",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界搭游戏场景，仔仔还原「猜数字游戏（刘邦项羽版）」游戏高光",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：游戏圈、二次元",
-        "event": "七夕/KOC通用",
-        "script": "用做个表情包把猜数字游戏（刘邦项羽版）游戏梗图做成仔仔表情包",
-        "tags": "#多闪仔仔 #全员多闪qq人 #在多闪跨次元相遇 #多闪二次元相亲角"
-      },
-      "globalRank": 90
-    },
-    {
-      "id": "4d3bc5676c73",
-      "rank": 51,
       "title": "上海日式拉面挑战，25分钟免单再送两张拉面券。能吃饱吗？",
       "hot": 0,
       "hotDisplay": "-",
@@ -2098,20 +2075,20 @@ const TREND_DATA = {
       "category": "舞蹈挑战",
       "link": "https://www.bilibili.com/video/BV1Ga1ezEE33",
       "duoshanScore": 95,
-      "idea": "用「做个表情包」技能把上海日式拉面挑战，25分钟免单再送两张拉面券。能吃饱吗？名场面做成仔仔表情包，聊天时甩出来",
+      "idea": "发起精灵法庭审判:「谁的上海日式拉面挑战，25分钟免单再送两张拉面券。能吃饱吗？跳得最烂」，判罚仔仔世界罚站3分钟",
       "brief": {
         "zaiZaiPlay": "在仔仔世界用Open仔仔发起「上海日式拉面挑战，25分钟免单再送两张拉面券。能吃饱吗？」同名舞蹈挑战，仔仔替你@同好来PK",
         "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
         "circle": "圈层：舞蹈圈、校园圈",
         "event": "七夕/KOC通用",
-        "script": "用仔仔还原「上海日式拉面挑战，25分钟免单再送两张拉面券。能吃饱吗？」经典动作，在仔仔世界搭舞台场景，和好友仔仔牵手跳舞",
+        "script": "发起精灵法庭审判:「谁的上海日式拉面挑战，25分钟免单再送两张拉面券。能吃饱吗？跳得最烂」，判罚仔仔世界罚站3分钟",
         "tags": "#多闪仔仔 #有多闪不孤单 #仔仔世界代餐文学 #多闪二次元相亲角"
       },
-      "globalRank": 91
+      "globalRank": 90
     },
     {
-      "id": "aa104110ddd7",
-      "rank": 52,
+      "id": "2a840dac0fbc",
+      "rank": 51,
       "title": "当领域展开变成跨维度会怎么样？",
       "hot": 0,
       "hotDisplay": "-",
@@ -2121,20 +2098,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Bz1Yz9EgC",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把当领域展开变成跨维度会怎么样？相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论当领域展开变成跨维度会怎么样？，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「当领域展开变成跨维度会怎么样？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把当领域展开变成跨维度会怎么样？相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论当领域展开变成跨维度会怎么样？，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 92
+      "globalRank": 91
     },
     {
-      "id": "20f47f04059b",
-      "rank": 53,
+      "id": "6ca54dfd5625",
+      "rank": 52,
       "title": "灭霸吐槽老师，结果全校都听见了【AI整活放映厅】",
       "hot": 0,
       "hotDisplay": "-",
@@ -2150,14 +2127,14 @@ const TREND_DATA = {
         "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
         "circle": "圈层：搞笑圈、校园圈",
         "event": "KOC通用",
-        "script": "用「做个表情包」技能截取灭霸吐槽老师，结果全校都听见了【AI整活放映厅】最搞笑瞬间生成专属表情包",
+        "script": "发起精灵法庭：「灭霸吐槽老师，结果全校都听见了【AI整活放映厅】里谁最离谱」，请小火人当庭审判",
         "tags": "#多闪仔仔 #开拍吧多闪 #全员多闪qq人"
       },
-      "globalRank": 93
+      "globalRank": 92
     },
     {
-      "id": "1a11de241d82",
-      "rank": 54,
+      "id": "43e8e7c57833",
+      "rank": 53,
       "title": "比老师深陷危险",
       "hot": 0,
       "hotDisplay": "-",
@@ -2167,20 +2144,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1UokvzuEGf",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论比老师深陷危险，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起比老师深陷危险相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「比老师深陷危险」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把比老师深陷危险相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起比老师深陷危险相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 94
+      "globalRank": 93
     },
     {
-      "id": "390d0f23fab1",
-      "rank": 55,
+      "id": "ebe41bacee78",
+      "rank": 54,
       "title": "【印 度 王 子】你现在开心了吧！",
       "hot": 0,
       "hotDisplay": "-",
@@ -2196,14 +2173,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起【印 度 王 子】你现在开心了吧！相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论【印 度 王 子】你现在开心了吧！，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 95
+      "globalRank": 94
     },
     {
-      "id": "ea71c2c650f8",
-      "rank": 56,
+      "id": "9610aa003412",
+      "rank": 55,
       "title": "会场实况：中餐申遗成功！但为啥日本书道也能申遗？",
       "hot": 0,
       "hotDisplay": "-",
@@ -2222,11 +2199,11 @@ const TREND_DATA = {
         "script": "仔仔世界搭场景讨论会场实况：中餐申遗成功！但为啥日本书道也能申遗？，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 96
+      "globalRank": 95
     },
     {
-      "id": "bbf3e708fc64",
-      "rank": 57,
+      "id": "1b37e7325eee",
+      "rank": 56,
       "title": "已被莫菲丝吓哭",
       "hot": 0,
       "hotDisplay": "-",
@@ -2242,14 +2219,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起已被莫菲丝吓哭相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论已被莫菲丝吓哭，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 97
+      "globalRank": 96
     },
     {
-      "id": "f4c8ddcc13b8",
-      "rank": 58,
+      "id": "d7ebe17cf0ed",
+      "rank": 57,
       "title": "发狂的魔法少女！这种偶像如何处置？【小廉速运篇#2】",
       "hot": 0,
       "hotDisplay": "-",
@@ -2259,7 +2236,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1gY1CzzEfh",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把发狂的魔法少女！这种偶像如何处置？【小廉速运篇#2】相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论发狂的魔法少女！这种偶像如何处置？【小廉速运篇#2】，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「发狂的魔法少女！这种偶像如何处置？【小廉速运篇#2】」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -2267,6 +2244,29 @@ const TREND_DATA = {
         "event": "KOC通用",
         "script": "仔仔世界搭场景讨论发狂的魔法少女！这种偶像如何处置？【小廉速运篇#2】，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 97
+    },
+    {
+      "id": "7d9d3a81b645",
+      "rank": 58,
+      "title": "猜数字游戏（刘邦项羽版）",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "bilibili",
+      "platformName": "B站热搜",
+      "platformColor": "#FB7299",
+      "category": "游戏电竞",
+      "link": "https://www.bilibili.com/video/BV1e11YzSEhc",
+      "duoshanScore": 55,
+      "idea": "畅聊晚自习发起游戏圈争议话题，让小火人加入抬杠",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界搭游戏场景，仔仔还原「猜数字游戏（刘邦项羽版）」游戏高光",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：游戏圈、二次元",
+        "event": "七夕/KOC通用",
+        "script": "用做个表情包把猜数字游戏（刘邦项羽版）游戏梗图做成仔仔表情包",
+        "tags": "#多闪仔仔 #全员多闪qq人 #在多闪跨次元相遇 #多闪二次元相亲角"
       },
       "globalRank": 98
     },
@@ -2288,7 +2288,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把【大鸣王潮1566】大的来了相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论【大鸣王潮1566】大的来了，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 99
@@ -2311,7 +2311,7 @@ const TREND_DATA = {
         "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
         "circle": "圈层：搞笑圈、校园圈",
         "event": "KOC通用",
-        "script": "发起精灵法庭：「童站视频：为什么现在骂人喜欢说“童”？“童”是个坏事吗？【梗外之音22】里谁最离谱」，请小火人当庭审判",
+        "script": "用仔仔还原「童站视频：为什么现在骂人喜欢说“童”？“童”是个坏事吗？【梗外之音22】」搞笑名场面，制作成二创小剧场发布",
         "tags": "#多闪仔仔 #开拍吧多闪 #全员多闪qq人"
       },
       "globalRank": 100
@@ -2328,13 +2328,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1dv16z6EUg",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起莫菲丝 VS 全方舟BOSS，被新时代术师吓哭【明日方舟】相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把莫菲丝 VS 全方舟BOSS，被新时代术师吓哭【明日方舟】相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「莫菲丝 VS 全方舟BOSS，被新时代术师吓哭【明日方舟】」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论莫菲丝 VS 全方舟BOSS，被新时代术师吓哭【明日方舟】，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起莫菲丝 VS 全方舟BOSS，被新时代术师吓哭【明日方舟】相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 101
@@ -2351,7 +2351,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1As19zREpx",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把XiPalette秀场🎨艺术大师𝑑𝑒春日调色盘相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起XiPalette秀场🎨艺术大师𝑑𝑒春日调色盘相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「XiPalette秀场🎨艺术大师𝑑𝑒春日调色盘」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -2374,13 +2374,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1g31hzKE31",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起德国正面临最大危机相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把德国正面临最大危机相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「德国正面临最大危机」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把德国正面临最大危机相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起德国正面临最大危机相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 103
@@ -2420,13 +2420,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1ER1XzLEqJ",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起最危险的行业 捕蟹人！一宿几十万美元 有钱挣没命花《恶海捕蟹记》相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 105
@@ -2449,7 +2449,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起「小白」华为Mate X8体验：这屏幕太舒服了相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把「小白」华为Mate X8体验：这屏幕太舒服了相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 106
@@ -2466,7 +2466,7 @@ const TREND_DATA = {
       "category": "科技数码",
       "link": "https://www.bilibili.com/video/BV1Fx1SzBEEH",
       "duoshanScore": 40,
-      "idea": "用仔仔搭科技发布会场景，仔仔介绍停电啦，还能做生意吗？【AI全民制作人】相关内容",
+      "idea": "畅聊晚自习发起「停电啦，还能做生意吗？【AI全民制作人】 A vs B 哪个更值得」话题讨论",
       "brief": {
         "zaiZaiPlay": "用仔仔世界展演「停电啦，还能做生意吗？【AI全民制作人】」相关内容，仔仔做科技解说",
         "skillBind": "技能：取名大师（【文字】小火人玩文字梗，）",
@@ -2478,31 +2478,8 @@ const TREND_DATA = {
       "globalRank": 107
     },
     {
-      "id": "66cebe02f083",
+      "id": "38ede0c28e5c",
       "rank": 68,
-      "title": "任务已下达：摧毁乐高桥",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "bilibili",
-      "platformName": "B站热搜",
-      "platformColor": "#FB7299",
-      "category": "其他热点",
-      "link": "https://www.bilibili.com/video/BV1jZ1XzVEBL",
-      "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起任务已下达：摧毁乐高桥相关话题，精准匹配同好交流",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「任务已下达：摧毁乐高桥」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论任务已下达：摧毁乐高桥，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 108
-    },
-    {
-      "id": "ee378529215f",
-      "rank": 69,
       "title": "深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！",
       "hot": 0,
       "hotDisplay": "-",
@@ -2518,37 +2495,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 109
+      "globalRank": 108
     },
     {
-      "id": "39db01ff0107",
-      "rank": 70,
-      "title": "电脑界古筝计划，启动！",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "bilibili",
-      "platformName": "B站热搜",
-      "platformColor": "#FB7299",
-      "category": "其他热点",
-      "link": "https://www.bilibili.com/video/BV15c1QzYE3t",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把电脑界古筝计划，启动！相关迷惑发言发给小火人解读",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「电脑界古筝计划，启动！」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起电脑界古筝计划，启动！相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 110
-    },
-    {
-      "id": "2bd8bedf11b5",
-      "rank": 71,
+      "id": "bd63b9fafeda",
+      "rank": 69,
       "title": "问题少年？复盘所有S16Diable的表现，真涅槃还是本质高手？为什么BLG选择他",
       "hot": 0,
       "hotDisplay": "-",
@@ -2564,14 +2518,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把问题少年？复盘所有S16Diable的表现，真涅槃还是本质高手？为什么BLG选择他相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论问题少年？复盘所有S16Diable的表现，真涅槃还是本质高手？为什么BLG选择他，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 111
+      "globalRank": 109
     },
     {
-      "id": "45398658bd36",
-      "rank": 72,
+      "id": "d2f6c7c758fe",
+      "rank": 70,
       "title": "这里是地狱吗？",
       "hot": 0,
       "hotDisplay": "-",
@@ -2581,20 +2535,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1aW1XziEDV",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论这里是地狱吗？，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起这里是地狱吗？相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「这里是地狱吗？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把这里是地狱吗？相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起这里是地狱吗？相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 112
+      "globalRank": 110
     },
     {
-      "id": "b1c4344100d3",
-      "rank": 73,
+      "id": "9cdd689262d1",
+      "rank": 71,
       "title": "可观测宇宙内最邪门的vlog",
       "hot": 0,
       "hotDisplay": "-",
@@ -2604,20 +2558,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1ko1Vz6EYM",
       "duoshanScore": 30,
-      "idea": "用Open仔仔替你发起可观测宇宙内最邪门的vlog相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论可观测宇宙内最邪门的vlog，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「可观测宇宙内最邪门的vlog」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把可观测宇宙内最邪门的vlog相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起可观测宇宙内最邪门的vlog相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 113
+      "globalRank": 111
     },
     {
-      "id": "8951e7e22a76",
-      "rank": 74,
+      "id": "fb9dac10b16a",
+      "rank": 72,
       "title": "同样是自助餐，为啥别人餐盘堆成山，你吃半小时就腻了?",
       "hot": 0,
       "hotDisplay": "-",
@@ -2627,20 +2581,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1xz1XzxEXb",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把同样是自助餐，为啥别人餐盘堆成山，你吃半小时就腻了?相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起同样是自助餐，为啥别人餐盘堆成山，你吃半小时就腻了?相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「同样是自助餐，为啥别人餐盘堆成山，你吃半小时就腻了?」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起同样是自助餐，为啥别人餐盘堆成山，你吃半小时就腻了?相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把同样是自助餐，为啥别人餐盘堆成山，你吃半小时就腻了?相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 114
+      "globalRank": 112
     },
     {
-      "id": "4ce98ea1fec4",
-      "rank": 75,
+      "id": "ce2e9a91ddcb",
+      "rank": 73,
       "title": "学会怼人公式，嘴笨也能，一句话噎死杠精！",
       "hot": 0,
       "hotDisplay": "-",
@@ -2656,14 +2610,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论学会怼人公式，嘴笨也能，一句话噎死杠精！，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起学会怼人公式，嘴笨也能，一句话噎死杠精！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 115
+      "globalRank": 113
     },
     {
-      "id": "8ba2da65b2f0",
-      "rank": 76,
+      "id": "31cfa9b28e82",
+      "rank": 74,
       "title": "被爸爸打扮成了他那个年代的非主流短发版",
       "hot": 0,
       "hotDisplay": "-",
@@ -2673,20 +2627,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1PX1izkE4w",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把被爸爸打扮成了他那个年代的非主流短发版相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论被爸爸打扮成了他那个年代的非主流短发版，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「被爸爸打扮成了他那个年代的非主流短发版」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把被爸爸打扮成了他那个年代的非主流短发版相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论被爸爸打扮成了他那个年代的非主流短发版，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 116
+      "globalRank": 114
     },
     {
-      "id": "d853bb809675",
-      "rank": 77,
+      "id": "2f2847312cc7",
+      "rank": 75,
       "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
       "hot": 0,
       "hotDisplay": "-",
@@ -2702,14 +2656,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起当灭世灾异降临修仙世界，文明会如何发展？（1）相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论当灭世灾异降临修仙世界，文明会如何发展？（1），让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 117
+      "globalRank": 115
     },
     {
-      "id": "85611877b947",
-      "rank": 78,
+      "id": "2e192dcbd55a",
+      "rank": 76,
       "title": "无敌装载机，最强NPC",
       "hot": 0,
       "hotDisplay": "-",
@@ -2725,14 +2679,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论无敌装载机，最强NPC，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起无敌装载机，最强NPC相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 118
+      "globalRank": 116
     },
     {
-      "id": "43ce5b3695d4",
-      "rank": 79,
+      "id": "3a00c3416dca",
+      "rank": 77,
       "title": "紧急紧急 不要下壁纸 不要下壁纸",
       "hot": 0,
       "hotDisplay": "-",
@@ -2742,20 +2696,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1fj1CzJEhY",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起紧急紧急 不要下壁纸 不要下壁纸相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论紧急紧急 不要下壁纸 不要下壁纸，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「紧急紧急 不要下壁纸 不要下壁纸」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论紧急紧急 不要下壁纸 不要下壁纸，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起紧急紧急 不要下壁纸 不要下壁纸相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 119
+      "globalRank": 117
     },
     {
-      "id": "b5fd1fef0d77",
-      "rank": 80,
+      "id": "8a1ff8799ae1",
+      "rank": 78,
       "title": "出片几秒钟，拍照两小时",
       "hot": 0,
       "hotDisplay": "-",
@@ -2765,20 +2719,43 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1NW19zxEwU",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论出片几秒钟，拍照两小时，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起出片几秒钟，拍照两小时相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「出片几秒钟，拍照两小时」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起出片几秒钟，拍照两小时相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论出片几秒钟，拍照两小时，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 120
+      "globalRank": 118
     },
     {
-      "id": "4c34162b5df6",
-      "rank": 81,
+      "id": "bddaa8dbfb38",
+      "rank": 79,
+      "title": "任务已下达：摧毁乐高桥",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "bilibili",
+      "platformName": "B站热搜",
+      "platformColor": "#FB7299",
+      "category": "其他热点",
+      "link": "https://www.bilibili.com/video/BV1jZ1XzVEBL",
+      "duoshanScore": 25,
+      "idea": "TA啥意思：把任务已下达：摧毁乐高桥相关迷惑发言发给小火人解读",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「任务已下达：摧毁乐高桥」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "仔仔世界搭场景讨论任务已下达：摧毁乐高桥，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 119
+    },
+    {
+      "id": "269f8de98e6c",
+      "rank": 80,
       "title": "倘若我不用墨写字呢？",
       "hot": 0,
       "hotDisplay": "-",
@@ -2788,20 +2765,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1o71Xz6Epo",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把倘若我不用墨写字呢？相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起倘若我不用墨写字呢？相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「倘若我不用墨写字呢？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把倘若我不用墨写字呢？相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起倘若我不用墨写字呢？相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 121
+      "globalRank": 120
     },
     {
-      "id": "f706459b3d76",
-      "rank": 82,
+      "id": "e13c3957521a",
+      "rank": 81,
       "title": "做手术住院，精神小妹来探病、喂饭的一天",
       "hot": 0,
       "hotDisplay": "-",
@@ -2817,14 +2794,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起做手术住院，精神小妹来探病、喂饭的一天相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论做手术住院，精神小妹来探病、喂饭的一天，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 122
+      "globalRank": 121
     },
     {
-      "id": "c45886effeb1",
-      "rank": 83,
+      "id": "b79e27ab6835",
+      "rank": 82,
       "title": "【奇点】打破第五面墙！《瑞莫》登峰造极的叙事骗局！S4E6深度解析|年度巨献|影视杂谈|Rick and Morty|成人动画|美剧|科幻|元叙事|消费主",
       "hot": 0,
       "hotDisplay": "-",
@@ -2840,14 +2817,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把【奇点】打破第五面墙！《瑞莫》登峰造极的叙事骗局！S4E6深度解析|年度巨献|影视杂谈|Rick and Morty|成人动画|美剧|科幻|元叙事|消费主相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论【奇点】打破第五面墙！《瑞莫》登峰造极的叙事骗局！S4E6深度解析|年度巨献|影视杂谈|Rick and Morty|成人动画|美剧|科幻|元叙事|消费主，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 123
+      "globalRank": 122
     },
     {
-      "id": "2409492bd347",
-      "rank": 84,
+      "id": "b4d6b821a31e",
+      "rank": 83,
       "title": "【邓肯】那些令人看完一身冷汗的亲身经历丨军人警察工作中遭遇的那些怪异事件（第八季）",
       "hot": 0,
       "hotDisplay": "-",
@@ -2857,43 +2834,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1wG1ezAERg",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起【邓肯】那些令人看完一身冷汗的亲身经历丨军人警察工作中遭遇的那些怪异事件（第八季）相关话题，精准匹...",
+      "idea": "仔仔世界搭场景讨论【邓肯】那些令人看完一身冷汗的亲身经历丨军人警察工作中遭遇的那些怪异事件（第八季），让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「【邓肯】那些令人看完一身冷汗的亲身经历丨军人警察工作中遭遇的那些怪异事件（第八季）」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起【邓肯】那些令人看完一身冷汗的亲身经历丨军人警察工作中遭遇的那些怪异事件（第八季）相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把【邓肯】那些令人看完一身冷汗的亲身经历丨军人警察工作中遭遇的那些怪异事件（第八季）相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 124
+      "globalRank": 123
     },
     {
-      "id": "50889ffe7d1d",
-      "rank": 85,
-      "title": "【绝区零】挽昼喂饭级攻略！哪些玩家值得抽？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "bilibili",
-      "platformName": "B站热搜",
-      "platformColor": "#FB7299",
-      "category": "游戏电竞",
-      "link": "https://www.bilibili.com/video/BV1g51dzgEyA",
-      "duoshanScore": 55,
-      "idea": "用做个表情包把【绝区零】挽昼喂饭级攻略！哪些玩家值得抽？游戏梗图做成仔仔表情包",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界搭游戏场景，仔仔还原「【绝区零】挽昼喂饭级攻略！哪些玩家值得抽？」游戏高光",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：游戏圈、二次元",
-        "event": "七夕/KOC通用",
-        "script": "用做个表情包把【绝区零】挽昼喂饭级攻略！哪些玩家值得抽？游戏梗图做成仔仔表情包",
-        "tags": "#多闪仔仔 #全员多闪qq人 #在多闪跨次元相遇 #多闪二次元相亲角"
-      },
-      "globalRank": 125
-    },
-    {
-      "id": "97451d366ac1",
-      "rank": 86,
+      "id": "f4ab9bf79529",
+      "rank": 84,
       "title": "【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！",
       "hot": 0,
       "hotDisplay": "-",
@@ -2903,7 +2857,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1p41kz9EFn",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！，让仔仔们各抒己见",
+      "idea": "TA啥意思：把【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -2912,11 +2866,11 @@ const TREND_DATA = {
         "script": "TA啥意思：把【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 126
+      "globalRank": 124
     },
     {
-      "id": "ab73d3f3a4ac",
-      "rank": 87,
+      "id": "138e7f7e549b",
+      "rank": 85,
       "title": "【星星不愿入睡】DS-1至DS-8一摆到底合集版 摆完挂机 简单好抄",
       "hot": 0,
       "hotDisplay": "-",
@@ -2926,20 +2880,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1e616zTEdR",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起【星星不愿入睡】DS-1至DS-8一摆到底合集版 摆完挂机 简单好抄相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论【星星不愿入睡】DS-1至DS-8一摆到底合集版 摆完挂机 简单好抄，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「【星星不愿入睡】DS-1至DS-8一摆到底合集版 摆完挂机 简单好抄」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起【星星不愿入睡】DS-1至DS-8一摆到底合集版 摆完挂机 简单好抄相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论【星星不愿入睡】DS-1至DS-8一摆到底合集版 摆完挂机 简单好抄，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 127
+      "globalRank": 125
     },
     {
-      "id": "6d6feb28fe33",
-      "rank": 88,
+      "id": "746e45e11dc3",
+      "rank": 86,
       "title": "第2期 为什么古代争天下，总绕不开地图上这九个位置❓",
       "hot": 0,
       "hotDisplay": "-",
@@ -2949,20 +2903,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1ks1hzxEtL",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把第2期 为什么古代争天下，总绕不开地图上这九个位置❓相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起第2期 为什么古代争天下，总绕不开地图上这九个位置❓相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「第2期 为什么古代争天下，总绕不开地图上这九个位置❓」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起第2期 为什么古代争天下，总绕不开地图上这九个位置❓相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论第2期 为什么古代争天下，总绕不开地图上这九个位置❓，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 128
+      "globalRank": 126
     },
     {
-      "id": "3933c3398626",
-      "rank": 89,
+      "id": "d7113dd9a3b7",
+      "rank": 87,
       "title": "遗憾吗",
       "hot": 0,
       "hotDisplay": "-",
@@ -2981,11 +2935,34 @@ const TREND_DATA = {
         "script": "用Open仔仔替你发起遗憾吗相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 129
+      "globalRank": 127
     },
     {
-      "id": "618e312dc1fe",
-      "rank": 90,
+      "id": "fede8963f79b",
+      "rank": 88,
+      "title": "电脑界古筝计划，启动！",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "bilibili",
+      "platformName": "B站热搜",
+      "platformColor": "#FB7299",
+      "category": "其他热点",
+      "link": "https://www.bilibili.com/video/BV15c1QzYE3t",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论电脑界古筝计划，启动！，让仔仔们各抒己见",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「电脑界古筝计划，启动！」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "仔仔世界搭场景讨论电脑界古筝计划，启动！，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 128
+    },
+    {
+      "id": "5ada5fc648e4",
+      "rank": 89,
       "title": "让你们久等了！薯酥鸭腿饼！",
       "hot": 0,
       "hotDisplay": "-",
@@ -2995,7 +2972,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1941RzGEzr",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把让你们久等了！薯酥鸭腿饼！相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起让你们久等了！薯酥鸭腿饼！相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「让你们久等了！薯酥鸭腿饼！」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3004,11 +2981,11 @@ const TREND_DATA = {
         "script": "仔仔世界搭场景讨论让你们久等了！薯酥鸭腿饼！，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 130
+      "globalRank": 129
     },
     {
-      "id": "fdc3e6a0a10c",
-      "rank": 91,
+      "id": "c5b3ca5b33ed",
+      "rank": 90,
       "title": "世界上最遥远的距离，我终于抵达了！",
       "hot": 0,
       "hotDisplay": "-",
@@ -3027,11 +3004,11 @@ const TREND_DATA = {
         "script": "用Open仔仔替你发起世界上最遥远的距离，我终于抵达了！相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 131
+      "globalRank": 130
     },
     {
-      "id": "4391705b58c4",
-      "rank": 92,
+      "id": "126b0a55924b",
+      "rank": 91,
       "title": "自动对焦？可换镜头？Insta360 Ace Pro3真的强吗？",
       "hot": 0,
       "hotDisplay": "-",
@@ -3041,7 +3018,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1X51vzUEPz",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论自动对焦？可换镜头？Insta360 Ace Pro3真的强吗？，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起自动对焦？可换镜头？Insta360 Ace Pro3真的强吗？相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「自动对焦？可换镜头？Insta360 Ace Pro3真的强吗？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3050,11 +3027,11 @@ const TREND_DATA = {
         "script": "用Open仔仔替你发起自动对焦？可换镜头？Insta360 Ace Pro3真的强吗？相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 132
+      "globalRank": 131
     },
     {
-      "id": "cf9ea072ab0b",
-      "rank": 93,
+      "id": "589d1112d107",
+      "rank": 92,
       "title": "“明明每一句话都在说恨我，可她恨起来快哭了！”",
       "hot": 0,
       "hotDisplay": "-",
@@ -3070,14 +3047,14 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把“明明每一句话都在说恨我，可她恨起来快哭了！”相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论“明明每一句话都在说恨我，可她恨起来快哭了！”，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 133
+      "globalRank": 132
     },
     {
-      "id": "0e46be87db32",
-      "rank": 94,
+      "id": "33635f3cca55",
+      "rank": 93,
       "title": "老式拌饭",
       "hot": 0,
       "hotDisplay": "-",
@@ -3087,20 +3064,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1o71CzUEQV",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论老式拌饭，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起老式拌饭相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「老式拌饭」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把老式拌饭相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起老式拌饭相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 134
+      "globalRank": 133
     },
     {
-      "id": "cd929188815b",
-      "rank": 95,
+      "id": "8a753298d66a",
+      "rank": 94,
       "title": "《我的小学老师belike》",
       "hot": 0,
       "hotDisplay": "-",
@@ -3119,11 +3096,11 @@ const TREND_DATA = {
         "script": "仔仔世界搭场景讨论《我的小学老师belike》，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 135
+      "globalRank": 134
     },
     {
-      "id": "1530671b5cbb",
-      "rank": 96,
+      "id": "ed50de556282",
+      "rank": 95,
       "title": "【大国外交最前线】金正恩首次对中国进行国事访问，在人民大会堂现场关注",
       "hot": 0,
       "hotDisplay": "-",
@@ -3133,7 +3110,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1co1ezwEWP",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起【大国外交最前线】金正恩首次对中国进行国事访问，在人民大会堂现场关注相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把【大国外交最前线】金正恩首次对中国进行国事访问，在人民大会堂现场关注相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「【大国外交最前线】金正恩首次对中国进行国事访问，在人民大会堂现场关注」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3142,11 +3119,11 @@ const TREND_DATA = {
         "script": "仔仔世界搭场景讨论【大国外交最前线】金正恩首次对中国进行国事访问，在人民大会堂现场关注，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 136
+      "globalRank": 135
     },
     {
-      "id": "5702895fa59c",
-      "rank": 97,
+      "id": "59415e096e49",
+      "rank": 96,
       "title": "PICO Space Pro上手体验：VR头显的终极答案？",
       "hot": 0,
       "hotDisplay": "-",
@@ -3156,20 +3133,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1KJkvzvEfP",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把PICO Space Pro上手体验：VR头显的终极答案？相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起PICO Space Pro上手体验：VR头显的终极答案？相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「PICO Space Pro上手体验：VR头显的终极答案？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把PICO Space Pro上手体验：VR头显的终极答案？相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起PICO Space Pro上手体验：VR头显的终极答案？相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 137
+      "globalRank": 136
     },
     {
-      "id": "189accef5032",
-      "rank": 98,
+      "id": "a33cae6aa636",
+      "rank": 97,
       "title": "“光芒万丈”大战“画地为牢”！逐句拆解厉娜许飞雪山对谈：我们究竟该如何“往前走”？",
       "hot": 0,
       "hotDisplay": "-",
@@ -3179,7 +3156,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1Zo1azpE1U",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论“光芒万丈”大战“画地为牢”！逐句拆解厉娜许飞雪山对谈：我们究竟该如何“往前走”？，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起“光芒万丈”大战“画地为牢”！逐句拆解厉娜许飞雪山对谈：我们究竟该如何“往前走”？相关话题，精准匹...",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「“光芒万丈”大战“画地为牢”！逐句拆解厉娜许飞雪山对谈：我们究竟该如何“往前走”？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3188,11 +3165,11 @@ const TREND_DATA = {
         "script": "仔仔世界搭场景讨论“光芒万丈”大战“画地为牢”！逐句拆解厉娜许飞雪山对谈：我们究竟该如何“往前走”？，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 138
+      "globalRank": 137
     },
     {
-      "id": "f18bee248c17",
-      "rank": 99,
+      "id": "3ff13aebcaf4",
+      "rank": 98,
       "title": "狂烧86亿Token！Claude纯代码建模《流浪地球》长镜头和制作过程",
       "hot": 0,
       "hotDisplay": "-",
@@ -3202,20 +3179,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1wY1gzhEFo",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把狂烧86亿Token！Claude纯代码建模《流浪地球》长镜头和制作过程相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起狂烧86亿Token！Claude纯代码建模《流浪地球》长镜头和制作过程相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「狂烧86亿Token！Claude纯代码建模《流浪地球》长镜头和制作过程」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论狂烧86亿Token！Claude纯代码建模《流浪地球》长镜头和制作过程，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起狂烧86亿Token！Claude纯代码建模《流浪地球》长镜头和制作过程相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 139
+      "globalRank": 138
     },
     {
-      "id": "cc0921c2ea4f",
-      "rank": 100,
+      "id": "9d8e938082d7",
+      "rank": 99,
       "title": "迪士尼都束手无策！俄罗斯成了第一盗版大国",
       "hot": 0,
       "hotDisplay": "-",
@@ -3225,43 +3202,43 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.bilibili.com/video/BV1od18zLECu",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论迪士尼都束手无策！俄罗斯成了第一盗版大国，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起迪士尼都束手无策！俄罗斯成了第一盗版大国相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「迪士尼都束手无策！俄罗斯成了第一盗版大国」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起迪士尼都束手无策！俄罗斯成了第一盗版大国相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把迪士尼都束手无策！俄罗斯成了第一盗版大国相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 139
+    },
+    {
+      "id": "7c917653b48f",
+      "rank": 100,
+      "title": "《毕业是你的谎言》",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "bilibili",
+      "platformName": "B站热搜",
+      "platformColor": "#FB7299",
+      "category": "其他热点",
+      "link": "https://www.bilibili.com/video/BV1db1VzfEw8",
+      "duoshanScore": 25,
+      "idea": "TA啥意思：把《毕业是你的谎言》相关迷惑发言发给小火人解读",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「《毕业是你的谎言》」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起《毕业是你的谎言》相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 140
     },
     {
-      "id": "5fb64057d795",
+      "id": "e3c8d6a0ff99",
       "rank": 1,
-      "title": "篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "其他热点",
-      "link": "https://www.zhihu.com/question/2111522769393250810",
-      "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？相...",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 141
-    },
-    {
-      "id": "4747cc4d86a3",
-      "rank": 2,
       "title": "12月2日国务院批准成立中国特种化工集团，特种化工包括什么？背后有哪些重要意义？",
       "hot": 0,
       "hotDisplay": "-",
@@ -3277,7 +3254,30 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把12月2日国务院批准成立中国特种化工集团，特种化工包括什么？背后有哪些重要意义？相关迷惑发言发给小火人解读",
+        "script": "仔仔世界搭场景讨论12月2日国务院批准成立中国特种化工集团，特种化工包括什么？背后有哪些重要意义？，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 141
+    },
+    {
+      "id": "d2727c03301c",
+      "rank": 2,
+      "title": "篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "其他热点",
+      "link": "https://www.zhihu.com/question/2111522769393250810",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？，让仔...",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 142
@@ -3300,30 +3300,30 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把华为给鸿蒙 6 万员工加工资，并授予鸿蒙团队集体大功连，对此你怎么看？相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起华为给鸿蒙 6 万员工加工资，并授予鸿蒙团队集体大功连，对此你怎么看？相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 143
     },
     {
-      "id": "b00d3dfc9508",
+      "id": "298e2a90bdf4",
       "rank": 4,
-      "title": "白月光烂掉是什么感觉？",
+      "title": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "zhihu",
       "platformName": "知乎热榜",
       "platformColor": "#0066FF",
       "category": "其他热点",
-      "link": "https://www.zhihu.com/question/1897126780223067616",
+      "link": "https://www.zhihu.com/question/2111578255526466833",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论白月光烂掉是什么感觉？，让仔仔们各抒己见",
+      "idea": "TA啥意思：把颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？相关迷...",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「白月光烂掉是什么感觉？」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论白月光烂掉是什么感觉？，让仔仔们各抒己见",
+        "script": "仔仔世界搭场景讨论颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术不端吗？，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 144
@@ -3346,53 +3346,53 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把北京、河北、安徽等多地要求槟榔禁在校园周边售卖，透露出哪些信号？后续禁售范围可能会进一步扩大吗？相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起北京、河北、安徽等多地要求槟榔禁在校园周边售卖，透露出哪些信号？后续禁售范围可能会进一步扩大吗？相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 145
     },
     {
-      "id": "3586c17eb5ea",
+      "id": "1d6a7d0e4098",
       "rank": 6,
-      "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "社会热点",
-      "link": "https://www.zhihu.com/question/2111444233164953561",
-      "duoshanScore": 15,
-      "idea": "精灵法庭：围绕黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？中的争议人...",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？」话题讨论，仔仔替你表达观点",
-        "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解）",
-        "circle": "圈层：生活圈、校园圈",
-        "event": "KOC通用",
-        "script": "Open仔仔替你发表对黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？的看法，吸引同观点的好友来交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 146
-    },
-    {
-      "id": "f08d2af9b087",
-      "rank": 7,
-      "title": "新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？",
+      "title": "白月光烂掉是什么感觉？",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "zhihu",
       "platformName": "知乎热榜",
       "platformColor": "#0066FF",
       "category": "其他热点",
-      "link": "https://www.zhihu.com/question/2111465639437259585",
+      "link": "https://www.zhihu.com/question/1897126780223067616",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把白月光烂掉是什么感觉？相关迷惑发言发给小火人解读",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「白月光烂掉是什么感觉？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？，让仔仔们各抒己见",
+        "script": "仔仔世界搭场景讨论白月光烂掉是什么感觉？，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 146
+    },
+    {
+      "id": "0118469eb50b",
+      "rank": 7,
+      "title": "日元兑美元跌破 160 关口，日本财务大臣称必要时将果断干预汇市，此举能有效遏制日元走弱吗？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "其他热点",
+      "link": "https://www.zhihu.com/question/2111395736608847790",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起日元兑美元跌破 160 关口，日本财务大臣称必要时将果断干预汇市，此举能有效遏制日元走弱吗？相关话...",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「日元兑美元跌破 160 关口，日本财务大臣称必要时将果断干预汇市，此举能有效遏制日元走弱吗？」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起日元兑美元跌破 160 关口，日本财务大臣称必要时将果断干预汇市，此举能有效遏制日元走弱吗？相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 147
@@ -3421,8 +3421,77 @@ const TREND_DATA = {
       "globalRank": 148
     },
     {
-      "id": "0d39fd3bf77b",
+      "id": "09d4b8859ba3",
       "rank": 9,
+      "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "社会热点",
+      "link": "https://www.zhihu.com/question/2111444233164953561",
+      "duoshanScore": 15,
+      "idea": "精灵法庭：围绕黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？中的争议人...",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？」话题讨论，仔仔替你表达观点",
+        "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解）",
+        "circle": "圈层：生活圈、校园圈",
+        "event": "KOC通用",
+        "script": "Open仔仔替你发表对黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？的看法，吸引同观点的好友来交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 149
+    },
+    {
+      "id": "eab4d5602558",
+      "rank": 10,
+      "title": "新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "其他热点",
+      "link": "https://www.zhihu.com/question/2111465639437259585",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？相关话题，精准匹配同好交流",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把新华社发文谈「如何更好激活消费主引擎」，释放了哪些信号？相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 150
+    },
+    {
+      "id": "0f37dc9ed3c7",
+      "rank": 11,
+      "title": "比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "其他热点",
+      "link": "https://www.zhihu.com/question/2111204635960501276",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？，让仔仔们各抒己见",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "仔仔世界搭场景讨论比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 151
+    },
+    {
+      "id": "d4b1a0658df5",
+      "rank": 12,
       "title": "怎样看待厉娜口碑反转代言遭反噬，十几家合作品牌评论区被冲，网友称不换人就不买？品牌方该怎样应对？",
       "hot": 0,
       "hotDisplay": "-",
@@ -3441,57 +3510,11 @@ const TREND_DATA = {
         "script": "用Open仔仔替你发起怎样看待厉娜口碑反转代言遭反噬，十几家合作品牌评论区被冲，网友称不换人就不买？品牌方该怎样应对？相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 149
+      "globalRank": 152
     },
     {
-      "id": "94846484e58e",
-      "rank": 10,
-      "title": "日元兑美元跌破 160 关口，日本财务大臣称必要时将果断干预汇市，此举能有效遏制日元走弱吗？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "其他热点",
-      "link": "https://www.zhihu.com/question/2111395736608847790",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论日元兑美元跌破 160 关口，日本财务大臣称必要时将果断干预汇市，此举能有效遏制日元走弱吗？，让仔仔们...",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「日元兑美元跌破 160 关口，日本财务大臣称必要时将果断干预汇市，此举能有效遏制日元走弱吗？」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论日元兑美元跌破 160 关口，日本财务大臣称必要时将果断干预汇市，此举能有效遏制日元走弱吗？，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 150
-    },
-    {
-      "id": "0f37dc9ed3c7",
-      "rank": 11,
-      "title": "比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "其他热点",
-      "link": "https://www.zhihu.com/question/2111204635960501276",
-      "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？相关话题，精准匹配...",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起比亚迪 11 月各品牌销量公布，合计共售出 500170 辆汽车，这是什么水平？相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 151
-    },
-    {
-      "id": "842f345222c1",
-      "rank": 12,
+      "id": "f174fc34e2c5",
+      "rank": 13,
       "title": "湖北丹水河遭污水排污鱼虾大面积死亡，4名嫌犯被抓，多人被停职，为啥过去没发现？监管部门该承担啥责任？",
       "hot": 0,
       "hotDisplay": "-",
@@ -3501,36 +3524,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.zhihu.com/question/2110355642217133188",
       "duoshanScore": 10,
-      "idea": "用Open仔仔替你发起湖北丹水河遭污水排污鱼虾大面积死亡，4名嫌犯被抓，多人被停职，为啥过去没发现？监管部门该承担啥责任...",
+      "idea": "TA啥意思：把湖北丹水河遭污水排污鱼虾大面积死亡，4名嫌犯被抓，多人被停职，为啥过去没发现？监管部门该承担啥责任？相关迷...",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「湖北丹水河遭污水排污鱼虾大面积死亡，4名嫌犯被抓，多人被停职，为啥过去没发现？监管部门该承担啥责任？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
         "script": "仔仔世界搭场景讨论湖北丹水河遭污水排污鱼虾大面积死亡，4名嫌犯被抓，多人被停职，为啥过去没发现？监管部门该承担啥责任？，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 152
-    },
-    {
-      "id": "83ddefa4c561",
-      "rank": 13,
-      "title": "前 WE 教练 Sask 直播称 BLG 引入 Diable 是自寻死路，这一评价是否合理？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "其他热点",
-      "link": "https://www.zhihu.com/question/2111175338608824588",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论前 WE 教练 Sask 直播称 BLG 引入 Diable 是自寻死路，这一评价是否合理？，让仔仔们...",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「前 WE 教练 Sask 直播称 BLG 引入 Diable 是自寻死路，这一评价是否合理？」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论前 WE 教练 Sask 直播称 BLG 引入 Diable 是自寻死路，这一评价是否合理？，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 153
@@ -3547,7 +3547,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.zhihu.com/question/2111419011351237014",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？相...",
+      "idea": "TA啥意思：把广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？相关迷惑发...",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3570,7 +3570,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.zhihu.com/question/2021569359382849300",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把为什么有些墓葬在刚下葬不久就被盗了，有些却能保留完好？这跟防盗墓水平有关系吗？相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起为什么有些墓葬在刚下葬不久就被盗了，有些却能保留完好？这跟防盗墓水平有关系吗？相关话题，精准匹配同...",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「为什么有些墓葬在刚下葬不久就被盗了，有些却能保留完好？这跟防盗墓水平有关系吗？」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3582,100 +3582,8 @@ const TREND_DATA = {
       "globalRank": 155
     },
     {
-      "id": "b93438161443",
+      "id": "a7bcab4e44fe",
       "rank": 16,
-      "title": "《太平年》的成功是不是证明了历史大戏还有市场？为什么相似的题材没有大量复刻？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "其他热点",
-      "link": "https://www.zhihu.com/question/2111053812953891742",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把《太平年》的成功是不是证明了历史大戏还有市场？为什么相似的题材没有大量复刻？相关迷惑发言发给小火人解读",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「《太平年》的成功是不是证明了历史大戏还有市场？为什么相似的题材没有大量复刻？」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论《太平年》的成功是不是证明了历史大戏还有市场？为什么相似的题材没有大量复刻？，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 156
-    },
-    {
-      "id": "f8731d43edfb",
-      "rank": 17,
-      "title": "如何评价战锤40k最新官方动画《屠夫之钉》？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "社会热点",
-      "link": "https://www.zhihu.com/question/2111160138971223380",
-      "duoshanScore": 30,
-      "idea": "用仔仔世界搭讨论场景，仔仔们围绕「如何评价战锤40k最新官方动画《屠夫之钉》？」展开辩论",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「如何评价战锤40k最新官方动画《屠夫之钉》？」话题讨论，仔仔替你表达观点",
-        "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解）",
-        "circle": "圈层：生活圈、校园圈",
-        "event": "KOC通用",
-        "script": "精灵法庭：围绕如何评价战锤40k最新官方动画《屠夫之钉》？中的争议人物/事件发起审判",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 157
-    },
-    {
-      "id": "6fa3eaecffde",
-      "rank": 18,
-      "title": "网上丘成桐褒贬不一，口碑差别极大，究竟真相事实如何？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "其他热点",
-      "link": "https://www.zhihu.com/question/9462398288",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把网上丘成桐褒贬不一，口碑差别极大，究竟真相事实如何？相关迷惑发言发给小火人解读",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「网上丘成桐褒贬不一，口碑差别极大，究竟真相事实如何？」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论网上丘成桐褒贬不一，口碑差别极大，究竟真相事实如何？，让仔仔们各抒己见",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 158
-    },
-    {
-      "id": "7dddc642c131",
-      "rank": 19,
-      "title": "请说出一个对大学生很实用，但却容易被忽略的技能？",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "zhihu",
-      "platformName": "知乎热榜",
-      "platformColor": "#0066FF",
-      "category": "其他热点",
-      "link": "https://www.zhihu.com/question/2109235256779981448",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把请说出一个对大学生很实用，但却容易被忽略的技能？相关迷惑发言发给小火人解读",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「请说出一个对大学生很实用，但却容易被忽略的技能？」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把请说出一个对大学生很实用，但却容易被忽略的技能？相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 159
-    },
-    {
-      "id": "86c342b8ac27",
-      "rank": 20,
       "title": "黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？",
       "hot": 0,
       "hotDisplay": "-",
@@ -3685,14 +3593,106 @@ const TREND_DATA = {
       "category": "影视综艺",
       "link": "https://www.zhihu.com/question/2108890123911942976",
       "duoshanScore": 60,
-      "idea": "TA啥意思：把黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？角色台词发给小火人做阅读理解",
+      "idea": "用仔仔还原「黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？」经典场景，制作成CP向二创小剧场",
       "brief": {
         "zaiZaiPlay": "用仔仔世界复刻「黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？」影视名场面，仔仔平替角色演绎",
         "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解） + 恋爱军师（【文字+表情包】小火人分）",
         "circle": "圈层：影视圈、追星圈",
         "event": "七夕/KOC通用",
-        "script": "TA啥意思：把黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？角色台词发给小火人做阅读理解",
+        "script": "用仔仔还原「黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？」经典场景，制作成CP向二创小剧场",
         "tags": "#多闪仔仔 #仔仔世界代餐文学 #在多闪跨次元相遇 #多闪二次元相亲角"
+      },
+      "globalRank": 156
+    },
+    {
+      "id": "096091f60dbf",
+      "rank": 17,
+      "title": "《太平年》的成功是不是证明了历史大戏还有市场？为什么相似的题材没有大量复刻？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "其他热点",
+      "link": "https://www.zhihu.com/question/2111053812953891742",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论《太平年》的成功是不是证明了历史大戏还有市场？为什么相似的题材没有大量复刻？，让仔仔们各抒己见",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「《太平年》的成功是不是证明了历史大戏还有市场？为什么相似的题材没有大量复刻？」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把《太平年》的成功是不是证明了历史大戏还有市场？为什么相似的题材没有大量复刻？相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 157
+    },
+    {
+      "id": "b46aca32afac",
+      "rank": 18,
+      "title": "韩国不是人均GDP和人均薪资超越日本了吗？为什么还有几十万韩国人在日打工，忍受日本老登的论资欺压？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "其他热点",
+      "link": "https://www.zhihu.com/question/2109063763005657915",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论韩国不是人均GDP和人均薪资超越日本了吗？为什么还有几十万韩国人在日打工，忍受日本老登的论资欺压？，让...",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「韩国不是人均GDP和人均薪资超越日本了吗？为什么还有几十万韩国人在日打工，忍受日本老登的论资欺压？」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起韩国不是人均GDP和人均薪资超越日本了吗？为什么还有几十万韩国人在日打工，忍受日本老登的论资欺压？相关话题，精准匹配同好交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 158
+    },
+    {
+      "id": "8f0246f9ce9f",
+      "rank": 19,
+      "title": "如何看待雅迪CEO在武汉送一天外卖跑了15单，自称只是入门感受？评论区里骑手说的建议他真能带回吗？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "其他热点",
+      "link": "https://www.zhihu.com/question/2111043884251887574",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起如何看待雅迪CEO在武汉送一天外卖跑了15单，自称只是入门感受？评论区里骑手说的建议他真能带回吗？...",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「如何看待雅迪CEO在武汉送一天外卖跑了15单，自称只是入门感受？评论区里骑手说的建议他真能带回吗？」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起如何看待雅迪CEO在武汉送一天外卖跑了15单，自称只是入门感受？评论区里骑手说的建议他真能带回吗？相关话题，精准匹配同好交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 159
+    },
+    {
+      "id": "830d4eaf6af1",
+      "rank": 20,
+      "title": "12月初罕见大回暖，专家却集体预警寒潮风险，该怎么理解这场「反常回暖」的危险信号？",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "zhihu",
+      "platformName": "知乎热榜",
+      "platformColor": "#0066FF",
+      "category": "社会热点",
+      "link": "https://www.zhihu.com/question/2111058666912757195",
+      "duoshanScore": 30,
+      "idea": "Open仔仔替你发表对12月初罕见大回暖，专家却集体预警寒潮风险，该怎么理解这场「反常回暖」的危险信号？的看法，吸引同观...",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「12月初罕见大回暖，专家却集体预警寒潮风险，该怎么理解这场「反常回暖」的危险信号？」话题讨论，仔仔替你表达观点",
+        "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解）",
+        "circle": "圈层：生活圈、校园圈",
+        "event": "KOC通用",
+        "script": "Open仔仔替你发表对12月初罕见大回暖，专家却集体预警寒潮风险，该怎么理解这场「反常回暖」的危险信号？的看法，吸引同观点的好友来交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 160
     },
@@ -3708,13 +3708,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起读懂中国关键要读懂中国共产党相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把读懂中国关键要读懂中国共产党相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「读懂中国关键要读懂中国共产党」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起读懂中国关键要读懂中国共产党相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把读懂中国关键要读懂中国共产党相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 161
@@ -3737,7 +3737,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把华为超6.1万名员工工资升一等相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起华为超6.1万名员工工资升一等相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 162
@@ -3754,13 +3754,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起沈晓明被查相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把沈晓明被查相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「沈晓明被查」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起沈晓明被查相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把沈晓明被查相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 163
@@ -3777,7 +3777,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把这四座城承载读懂中国的时间坐标相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起这四座城承载读懂中国的时间坐标相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「这四座城承载读懂中国的时间坐标」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3800,7 +3800,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E6%9D%AD%E5%B7%9E%E5%A5%B3%E5%AD%9048%E5%85%83%E7%A7%9F%E5%88%B058%E5%B9%B3%E5%BB%89%E7%A7%9F%E6%88%BF",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论杭州女子48元租到58平廉租房，让仔仔们各抒己见",
+      "idea": "TA啥意思：把杭州女子48元租到58平廉租房相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「杭州女子48元租到58平廉租房」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3829,7 +3829,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论50亿“诈骗”案宣判 金龙鱼：坚决不认，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起50亿“诈骗”案宣判 金龙鱼：坚决不认相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 166
@@ -3852,7 +3852,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论杨毅硬刚篮协，让仔仔们各抒己见",
+        "script": "TA啥意思：把杨毅硬刚篮协相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 167
@@ -3869,13 +3869,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E2%80%9C%E6%9C%BA%E5%99%A8%E7%8B%BC%E7%BE%A4%E2%80%9D%E4%BA%AE%E7%9B%B8%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把中国“机器狼群”亮相珠海航展相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论中国“机器狼群”亮相珠海航展，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「中国“机器狼群”亮相珠海航展」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起中国“机器狼群”亮相珠海航展相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论中国“机器狼群”亮相珠海航展，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 168
@@ -3892,13 +3892,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E5%9B%BD%E4%BA%A7%E5%8F%96%E6%9A%96%E5%B0%8F%E5%AE%B6%E7%94%B5%E5%9C%A8%E8%A5%BF%E7%8F%AD%E7%89%99%E7%81%AB%E4%BA%86",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把国产取暖小家电在西班牙火了相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论国产取暖小家电在西班牙火了，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「国产取暖小家电在西班牙火了」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论国产取暖小家电在西班牙火了，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起国产取暖小家电在西班牙火了相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 169
@@ -3915,7 +3915,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E2%80%9C%E8%B0%A2%E5%A8%9C%E7%9B%97%E5%9B%BE%E2%80%9D%E5%BC%95%E7%83%AD%E8%AE%AE%20%E6%91%84%E5%BD%B1%E5%B8%88%E8%87%B4%E6%AD%89",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把“谢娜盗图”引热议 摄影师致歉相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论“谢娜盗图”引热议 摄影师致歉，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「“谢娜盗图”引热议 摄影师致歉」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -3927,24 +3927,24 @@ const TREND_DATA = {
       "globalRank": 170
     },
     {
-      "id": "eeee5b762dce",
+      "id": "2809ae2e371d",
       "rank": 11,
-      "title": "快手被曝新一轮大裁员 比例或达20%",
+      "title": "中办、国办：中小学生每天一节体育课",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "baidu",
       "platformName": "百度热搜",
       "platformColor": "#2932E1",
       "category": "其他热点",
-      "link": "https://www.baidu.com/s?wd=%E5%BF%AB%E6%89%8B%E8%A2%AB%E6%9B%9D%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A3%81%E5%91%98%20%E6%AF%94%E4%BE%8B%E6%88%96%E8%BE%BE20%25",
+      "link": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%8A%9E%E3%80%81%E5%9B%BD%E5%8A%9E%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E6%AF%8F%E5%A4%A9%E4%B8%80%E8%8A%82%E4%BD%93%E8%82%B2%E8%AF%BE",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起快手被曝新一轮大裁员 比例或达20%相关话题，精准匹配同好交流",
+      "idea": "用Open仔仔替你发起中办、国办：中小学生每天一节体育课相关话题，精准匹配同好交流",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「快手被曝新一轮大裁员 比例或达20%」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「中办、国办：中小学生每天一节体育课」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起快手被曝新一轮大裁员 比例或达20%相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论中办、国办：中小学生每天一节体育课，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 171
@@ -3961,13 +3961,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E2%80%9C%E9%87%91%E6%B2%99%E6%B1%9F%E7%95%94%E6%9C%89%E4%BA%BA%E5%81%B7%E6%8B%86%E6%88%90%E6%98%86%E9%93%81%E8%B7%AF%E2%80%9D%E4%B8%8D%E5%AE%9E",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论“金沙江畔有人偷拆成昆铁路”不实，让仔仔们各抒己见",
+      "idea": "用Open仔仔替你发起“金沙江畔有人偷拆成昆铁路”不实相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「“金沙江畔有人偷拆成昆铁路”不实」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起“金沙江畔有人偷拆成昆铁路”不实相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把“金沙江畔有人偷拆成昆铁路”不实相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 172
@@ -3984,13 +3984,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起巴菲特每天喝5罐可乐相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论巴菲特每天喝5罐可乐，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「巴菲特每天喝5罐可乐」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把巴菲特每天喝5罐可乐相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起巴菲特每天喝5罐可乐相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 173
@@ -4013,7 +4013,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论比亚迪国内首款皮卡来了，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起比亚迪国内首款皮卡来了相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 174
@@ -4030,13 +4030,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%99%9A%E5%B9%B4%E5%9D%9A%E6%8C%81%E7%9A%844%E4%B8%AA%E5%81%A5%E5%BA%B7%E4%B9%A0%E6%83%AF",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论巴菲特晚年坚持的4个健康习惯，让仔仔们各抒己见",
+      "idea": "TA啥意思：把巴菲特晚年坚持的4个健康习惯相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「巴菲特晚年坚持的4个健康习惯」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起巴菲特晚年坚持的4个健康习惯相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论巴菲特晚年坚持的4个健康习惯，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 175
@@ -4053,7 +4053,7 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.baidu.com/s?wd=%E8%BF%90-20%E6%97%81%E7%A5%9E%E7%A7%98%E6%96%B0%E5%9E%8B%E6%88%98%E8%BD%A6%E4%BA%AE%E7%9B%B8",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把运-20旁神秘新型战车亮相相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起运-20旁神秘新型战车亮相相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「运-20旁神秘新型战车亮相」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
@@ -4065,54 +4065,31 @@ const TREND_DATA = {
       "globalRank": 176
     },
     {
-      "id": "30a1602f90d0",
+      "id": "8fc32161d29e",
       "rank": 17,
-      "title": "DeepSeek交出国产芯片最需要的命脉",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "baidu",
-      "platformName": "百度热搜",
-      "platformColor": "#2932E1",
-      "category": "科技数码",
-      "link": "https://www.baidu.com/s?wd=DeepSeek%E4%BA%A4%E5%87%BA%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E6%9C%80%E9%9C%80%E8%A6%81%E7%9A%84%E5%91%BD%E8%84%89",
-      "duoshanScore": 40,
-      "idea": "畅聊晚自习发起「DeepSeek交出国产芯片最需要的命脉 A vs B 哪个更值得」话题讨论",
-      "brief": {
-        "zaiZaiPlay": "用仔仔世界展演「DeepSeek交出国产芯片最需要的命脉」相关内容，仔仔做科技解说",
-        "skillBind": "技能：取名大师（【文字】小火人玩文字梗，）",
-        "circle": "圈层：科技圈、数码圈",
-        "event": "KOC通用",
-        "script": "用仔仔搭科技发布会场景，仔仔介绍DeepSeek交出国产芯片最需要的命脉相关内容",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 177
-    },
-    {
-      "id": "6ffa103955bc",
-      "rank": 18,
-      "title": "癌症从“感染型”向“生活型”转变",
+      "title": "快手被曝新一轮大裁员 比例或达20%",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "baidu",
       "platformName": "百度热搜",
       "platformColor": "#2932E1",
       "category": "其他热点",
-      "link": "https://www.baidu.com/s?wd=%E7%99%8C%E7%97%87%E4%BB%8E%E2%80%9C%E6%84%9F%E6%9F%93%E5%9E%8B%E2%80%9D%E5%90%91%E2%80%9C%E7%94%9F%E6%B4%BB%E5%9E%8B%E2%80%9D%E8%BD%AC%E5%8F%98",
+      "link": "https://www.baidu.com/s?wd=%E5%BF%AB%E6%89%8B%E8%A2%AB%E6%9B%9D%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A3%81%E5%91%98%20%E6%AF%94%E4%BE%8B%E6%88%96%E8%BE%BE20%25",
       "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论癌症从“感染型”向“生活型”转变，让仔仔们各抒己见",
+      "idea": "仔仔世界搭场景讨论快手被曝新一轮大裁员 比例或达20%，让仔仔们各抒己见",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「癌症从“感染型”向“生活型”转变」话题活动，仔仔替你找到同好",
+        "zaiZaiPlay": "在仔仔世界发起「快手被曝新一轮大裁员 比例或达20%」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起癌症从“感染型”向“生活型”转变相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把快手被曝新一轮大裁员 比例或达20%相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 178
+      "globalRank": 177
     },
     {
-      "id": "a87c736512c5",
-      "rank": 19,
+      "id": "f0135fcc88e3",
+      "rank": 18,
       "title": "杨洋陈都灵新剧被指“职场性骚扰”",
       "hot": 0,
       "hotDisplay": "-",
@@ -4128,30 +4105,53 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起杨洋陈都灵新剧被指“职场性骚扰”相关话题，精准匹配同好交流",
+        "script": "仔仔世界搭场景讨论杨洋陈都灵新剧被指“职场性骚扰”，让仔仔们各抒己见",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 179
+      "globalRank": 178
     },
     {
-      "id": "5bfa8b0c35b9",
-      "rank": 20,
-      "title": "男子发“确诊艾滋15年”被健身房退卡",
+      "id": "80b769e7c303",
+      "rank": 19,
+      "title": "DeepSeek交出国产芯片最需要的命脉",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "baidu",
       "platformName": "百度热搜",
       "platformColor": "#2932E1",
-      "category": "其他热点",
-      "link": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%8F%91%E2%80%9C%E7%A1%AE%E8%AF%8A%E8%89%BE%E6%BB%8B15%E5%B9%B4%E2%80%9D%E8%A2%AB%E5%81%A5%E8%BA%AB%E6%88%BF%E9%80%80%E5%8D%A1",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把男子发“确诊艾滋15年”被健身房退卡相关迷惑发言发给小火人解读",
+      "category": "科技数码",
+      "link": "https://www.baidu.com/s?wd=DeepSeek%E4%BA%A4%E5%87%BA%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E6%9C%80%E9%9C%80%E8%A6%81%E7%9A%84%E5%91%BD%E8%84%89",
+      "duoshanScore": 40,
+      "idea": "取名大师给DeepSeek交出国产芯片最需要的命脉相关产品起搞笑昵称",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「男子发“确诊艾滋15年”被健身房退卡」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
+        "zaiZaiPlay": "用仔仔世界展演「DeepSeek交出国产芯片最需要的命脉」相关内容，仔仔做科技解说",
+        "skillBind": "技能：取名大师（【文字】小火人玩文字梗，）",
+        "circle": "圈层：科技圈、数码圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起男子发“确诊艾滋15年”被健身房退卡相关话题，精准匹配同好交流",
+        "script": "畅聊晚自习发起「DeepSeek交出国产芯片最需要的命脉 A vs B 哪个更值得」话题讨论",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 179
+    },
+    {
+      "id": "67f1f8540202",
+      "rank": 20,
+      "title": "官方通报风电项目影响兔狲调查结果",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "baidu",
+      "platformName": "百度热搜",
+      "platformColor": "#2932E1",
+      "category": "社会热点",
+      "link": "https://www.baidu.com/s?wd=%E5%AE%98%E6%96%B9%E9%80%9A%E6%8A%A5%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E5%BD%B1%E5%93%8D%E5%85%94%E7%8B%B2%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C",
+      "duoshanScore": 0,
+      "idea": "Open仔仔替你发表对官方通报风电项目影响兔狲调查结果的看法，吸引同观点的好友来交流",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「官方通报风电项目影响兔狲调查结果」话题讨论，仔仔替你表达观点",
+        "skillBind": "技能：TA啥意思（【文字】小火人做阅读理解）",
+        "circle": "圈层：生活圈、校园圈",
+        "event": "KOC通用",
+        "script": "用仔仔世界搭讨论场景，仔仔们围绕「官方通报风电项目影响兔狲调查结果」展开辩论",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 180
@@ -4168,13 +4168,13 @@ const TREND_DATA = {
       "category": "科技数码",
       "link": "https://www.toutiao.com/trending/7714661238466154038/",
       "duoshanScore": 40,
-      "idea": "畅聊晚自习发起「DeepSeek交出国产芯片最需要的命脉 A vs B 哪个更值得」话题讨论",
+      "idea": "用仔仔搭科技发布会场景，仔仔介绍DeepSeek交出国产芯片最需要的命脉相关内容",
       "brief": {
         "zaiZaiPlay": "用仔仔世界展演「DeepSeek交出国产芯片最需要的命脉」相关内容，仔仔做科技解说",
         "skillBind": "技能：取名大师（【文字】小火人玩文字梗，）",
         "circle": "圈层：科技圈、数码圈",
         "event": "KOC通用",
-        "script": "取名大师给DeepSeek交出国产芯片最需要的命脉相关产品起搞笑昵称",
+        "script": "畅聊晚自习发起「DeepSeek交出国产芯片最需要的命脉 A vs B 哪个更值得」话题讨论",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 181
@@ -4191,13 +4191,13 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.toutiao.com/trending/7714674896651075603/",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起湖南省委原书记沈晓明被查相关话题，精准匹配同好交流",
+      "idea": "仔仔世界搭场景讨论湖南省委原书记沈晓明被查，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「湖南省委原书记沈晓明被查」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起湖南省委原书记沈晓明被查相关话题，精准匹配同好交流",
+        "script": "TA啥意思：把湖南省委原书记沈晓明被查相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 182
@@ -4226,31 +4226,8 @@ const TREND_DATA = {
       "globalRank": 183
     },
     {
-      "id": "37090882a196",
+      "id": "51bc14a8f372",
       "rank": 4,
-      "title": "两办：全面实行中小学每天一节体育课",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "toutiao",
-      "platformName": "头条热搜",
-      "platformColor": "#FF5722",
-      "category": "其他热点",
-      "link": "https://www.toutiao.com/trending/7714632257503904283/",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论两办：全面实行中小学每天一节体育课，让仔仔们各抒己见",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「两办：全面实行中小学每天一节体育课」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起两办：全面实行中小学每天一节体育课相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 184
-    },
-    {
-      "id": "fd04fc490255",
-      "rank": 5,
       "title": "多所高校宣布调整外语学院",
       "hot": 0,
       "hotDisplay": "-",
@@ -4266,14 +4243,83 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论多所高校宣布调整外语学院，让仔仔们各抒己见",
+        "script": "TA啥意思：把多所高校宣布调整外语学院相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 184
+    },
+    {
+      "id": "e21f50e74adf",
+      "rank": 5,
+      "title": "两办：全面实行中小学每天一节体育课",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "toutiao",
+      "platformName": "头条热搜",
+      "platformColor": "#FF5722",
+      "category": "其他热点",
+      "link": "https://www.toutiao.com/trending/7714632257503904283/",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起两办：全面实行中小学每天一节体育课相关话题，精准匹配同好交流",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「两办：全面实行中小学每天一节体育课」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把两办：全面实行中小学每天一节体育课相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 185
     },
     {
-      "id": "9dd86b2fb8b8",
+      "id": "a096fe86e45a",
       "rank": 6,
+      "title": "山东艺考生撞脸宋威龙张凌赫",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "toutiao",
+      "platformName": "头条热搜",
+      "platformColor": "#FF5722",
+      "category": "其他热点",
+      "link": "https://www.toutiao.com/trending/7714589295638725129/",
+      "duoshanScore": 25,
+      "idea": "TA啥意思：把山东艺考生撞脸宋威龙张凌赫相关迷惑发言发给小火人解读",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「山东艺考生撞脸宋威龙张凌赫」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起山东艺考生撞脸宋威龙张凌赫相关话题，精准匹配同好交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 186
+    },
+    {
+      "id": "3b1c5afcee6f",
+      "rank": 7,
+      "title": "韩国和日本在人口增长上开始分化",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "toutiao",
+      "platformName": "头条热搜",
+      "platformColor": "#FF5722",
+      "category": "其他热点",
+      "link": "https://www.toutiao.com/trending/7714642193163488806/",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起韩国和日本在人口增长上开始分化相关话题，精准匹配同好交流",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「韩国和日本在人口增长上开始分化」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把韩国和日本在人口增长上开始分化相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 187
+    },
+    {
+      "id": "740216d5fbce",
+      "rank": 8,
       "title": "方程豹鲨鱼21.68万",
       "hot": 0,
       "hotDisplay": "-",
@@ -4283,43 +4329,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.toutiao.com/trending/7714265872835068425/",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把方程豹鲨鱼21.68万相关迷惑发言发给小火人解读",
+      "idea": "用Open仔仔替你发起方程豹鲨鱼21.68万相关话题，精准匹配同好交流",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「方程豹鲨鱼21.68万」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论方程豹鲨鱼21.68万，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起方程豹鲨鱼21.68万相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 186
+      "globalRank": 188
     },
     {
-      "id": "559d106cd738",
-      "rank": 7,
-      "title": "女正部王莉霞贪1.44亿被判无期",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "toutiao",
-      "platformName": "头条热搜",
-      "platformColor": "#FF5722",
-      "category": "其他热点",
-      "link": "https://www.toutiao.com/trending/7714627969855307827/",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论女正部王莉霞贪1.44亿被判无期，让仔仔们各抒己见",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「女正部王莉霞贪1.44亿被判无期」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把女正部王莉霞贪1.44亿被判无期相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 187
-    },
-    {
-      "id": "d1e93dfb2743",
-      "rank": 8,
+      "id": "b9497f3d8f6d",
+      "rank": 9,
       "title": "HIV感染者赤膊拍照被健身房退卡",
       "hot": 0,
       "hotDisplay": "-",
@@ -4338,51 +4361,28 @@ const TREND_DATA = {
         "script": "用Open仔仔替你发起HIV感染者赤膊拍照被健身房退卡相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 188
-    },
-    {
-      "id": "966802402a9b",
-      "rank": 9,
-      "title": "泰国总理时隔12天又来中国",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "toutiao",
-      "platformName": "头条热搜",
-      "platformColor": "#FF5722",
-      "category": "其他热点",
-      "link": "https://www.toutiao.com/trending/7714559419015053851/",
-      "duoshanScore": 25,
-      "idea": "仔仔世界搭场景讨论泰国总理时隔12天又来中国，让仔仔们各抒己见",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「泰国总理时隔12天又来中国」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起泰国总理时隔12天又来中国相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
       "globalRank": 189
     },
     {
-      "id": "eebe7a8c51a4",
+      "id": "34ed9a9aef36",
       "rank": 10,
-      "title": "华为给鸿蒙6.2万员工加工资",
+      "title": "研究：心梗脑梗发病前30年身体已报警",
       "hot": 0,
       "hotDisplay": "-",
       "platform": "toutiao",
       "platformName": "头条热搜",
       "platformColor": "#FF5722",
-      "category": "其他热点",
-      "link": "https://www.toutiao.com/trending/7714641027785605682/",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把华为给鸿蒙6.2万员工加工资相关迷惑发言发给小火人解读",
+      "category": "搞笑段子",
+      "link": "https://www.toutiao.com/trending/7714204232244937226/",
+      "duoshanScore": 85,
+      "idea": "用仔仔还原「研究：心梗脑梗发病前30年身体已报警」搞笑名场面，制作成二创小剧场发布",
       "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「华为给鸿蒙6.2万员工加工资」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
+        "zaiZaiPlay": "用仔仔世界演绎「研究：心梗脑梗发病前30年身体已报警」段子剧情，仔仔替你扮演搞笑角色",
+        "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
+        "circle": "圈层：搞笑圈、校园圈",
         "event": "KOC通用",
-        "script": "用Open仔仔替你发起华为给鸿蒙6.2万员工加工资相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
+        "script": "发起精灵法庭：「研究：心梗脑梗发病前30年身体已报警里谁最离谱」，请小火人当庭审判",
+        "tags": "#多闪仔仔 #开拍吧多闪 #全员多闪qq人"
       },
       "globalRank": 190
     },
@@ -4404,7 +4404,7 @@ const TREND_DATA = {
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "TA啥意思：把“金沙江畔有人偷拆成昆铁路”不实相关迷惑发言发给小火人解读",
+        "script": "用Open仔仔替你发起“金沙江畔有人偷拆成昆铁路”不实相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 191
@@ -4456,123 +4456,8 @@ const TREND_DATA = {
       "globalRank": 193
     },
     {
-      "id": "0a6d7aabca0b",
+      "id": "2a1fffbec4c9",
       "rank": 14,
-      "title": "王楚钦把小勒布伦打摔拍了",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "toutiao",
-      "platformName": "头条热搜",
-      "platformColor": "#FF5722",
-      "category": "其他热点",
-      "link": "https://www.toutiao.com/trending/7713967486852497451/",
-      "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起王楚钦把小勒布伦打摔拍了相关话题，精准匹配同好交流",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「王楚钦把小勒布伦打摔拍了」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "用Open仔仔替你发起王楚钦把小勒布伦打摔拍了相关话题，精准匹配同好交流",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 194
-    },
-    {
-      "id": "112d852fcc94",
-      "rank": 15,
-      "title": "王力宏子女近况惹人担忧",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "toutiao",
-      "platformName": "头条热搜",
-      "platformColor": "#FF5722",
-      "category": "其他热点",
-      "link": "https://www.toutiao.com/trending/7714370881792246298/",
-      "duoshanScore": 25,
-      "idea": "TA啥意思：把王力宏子女近况惹人担忧相关迷惑发言发给小火人解读",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「王力宏子女近况惹人担忧」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把王力宏子女近况惹人担忧相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 195
-    },
-    {
-      "id": "e8910bba13fe",
-      "rank": 16,
-      "title": "韩国和日本在人口增长上开始分化",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "toutiao",
-      "platformName": "头条热搜",
-      "platformColor": "#FF5722",
-      "category": "其他热点",
-      "link": "https://www.toutiao.com/trending/7714642193163488806/",
-      "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起韩国和日本在人口增长上开始分化相关话题，精准匹配同好交流",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「韩国和日本在人口增长上开始分化」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把韩国和日本在人口增长上开始分化相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 196
-    },
-    {
-      "id": "93cb66617b29",
-      "rank": 17,
-      "title": "“股神”巴菲特去世",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "toutiao",
-      "platformName": "头条热搜",
-      "platformColor": "#FF5722",
-      "category": "其他热点",
-      "link": "https://www.toutiao.com/trending/7713789016864636970/",
-      "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起“股神”巴菲特去世相关话题，精准匹配同好交流",
-      "brief": {
-        "zaiZaiPlay": "在仔仔世界发起「“股神”巴菲特去世」话题活动，仔仔替你找到同好",
-        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
-        "circle": "圈层：综合圈",
-        "event": "KOC通用",
-        "script": "TA啥意思：把“股神”巴菲特去世相关迷惑发言发给小火人解读",
-        "tags": "#多闪仔仔 #有多闪不孤单"
-      },
-      "globalRank": 197
-    },
-    {
-      "id": "beb688c19674",
-      "rank": 18,
-      "title": "研究：心梗脑梗发病前30年身体已报警",
-      "hot": 0,
-      "hotDisplay": "-",
-      "platform": "toutiao",
-      "platformName": "头条热搜",
-      "platformColor": "#FF5722",
-      "category": "搞笑段子",
-      "link": "https://www.toutiao.com/trending/7714204232244937226/",
-      "duoshanScore": 85,
-      "idea": "用仔仔还原「研究：心梗脑梗发病前30年身体已报警」搞笑名场面，制作成二创小剧场发布",
-      "brief": {
-        "zaiZaiPlay": "用仔仔世界演绎「研究：心梗脑梗发病前30年身体已报警」段子剧情，仔仔替你扮演搞笑角色",
-        "skillBind": "技能：精灵法庭（【文字+生图】小火人审判） + 做个表情包（【生图】小火人识别图片+）",
-        "circle": "圈层：搞笑圈、校园圈",
-        "event": "KOC通用",
-        "script": "用「做个表情包」技能截取研究：心梗脑梗发病前30年身体已报警最搞笑瞬间生成专属表情包",
-        "tags": "#多闪仔仔 #开拍吧多闪 #全员多闪qq人"
-      },
-      "globalRank": 198
-    },
-    {
-      "id": "28f7b105ff64",
-      "rank": 19,
       "title": "小伙血压200没感觉 医生开3克盐处方",
       "hot": 0,
       "hotDisplay": "-",
@@ -4582,20 +4467,20 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.toutiao.com/trending/7714531546526450202/",
       "duoshanScore": 25,
-      "idea": "TA啥意思：把小伙血压200没感觉 医生开3克盐处方相关迷惑发言发给小火人解读",
+      "idea": "仔仔世界搭场景讨论小伙血压200没感觉 医生开3克盐处方，让仔仔们各抒己见",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「小伙血压200没感觉 医生开3克盐处方」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论小伙血压200没感觉 医生开3克盐处方，让仔仔们各抒己见",
+        "script": "TA啥意思：把小伙血压200没感觉 医生开3克盐处方相关迷惑发言发给小火人解读",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
-      "globalRank": 199
+      "globalRank": 194
     },
     {
-      "id": "be02f9143462",
-      "rank": 20,
+      "id": "6c76c381aa2c",
+      "rank": 15,
       "title": "谢娜被曝盗图 摄影师致歉",
       "hot": 0,
       "hotDisplay": "-",
@@ -4605,13 +4490,128 @@ const TREND_DATA = {
       "category": "其他热点",
       "link": "https://www.toutiao.com/trending/7714661733951946806/",
       "duoshanScore": 25,
-      "idea": "用Open仔仔替你发起谢娜被曝盗图 摄影师致歉相关话题，精准匹配同好交流",
+      "idea": "TA啥意思：把谢娜被曝盗图 摄影师致歉相关迷惑发言发给小火人解读",
       "brief": {
         "zaiZaiPlay": "在仔仔世界发起「谢娜被曝盗图 摄影师致歉」话题活动，仔仔替你找到同好",
         "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
         "circle": "圈层：综合圈",
         "event": "KOC通用",
-        "script": "仔仔世界搭场景讨论谢娜被曝盗图 摄影师致歉，让仔仔们各抒己见",
+        "script": "用Open仔仔替你发起谢娜被曝盗图 摄影师致歉相关话题，精准匹配同好交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 195
+    },
+    {
+      "id": "c4e9e4ad40db",
+      "rank": 16,
+      "title": "女正部王莉霞贪1.44亿被判无期",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "toutiao",
+      "platformName": "头条热搜",
+      "platformColor": "#FF5722",
+      "category": "其他热点",
+      "link": "https://www.toutiao.com/trending/7714627969855307827/",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起女正部王莉霞贪1.44亿被判无期相关话题，精准匹配同好交流",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「女正部王莉霞贪1.44亿被判无期」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "TA啥意思：把女正部王莉霞贪1.44亿被判无期相关迷惑发言发给小火人解读",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 196
+    },
+    {
+      "id": "2691ffe678b3",
+      "rank": 17,
+      "title": "华为给鸿蒙6.2万员工加工资",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "toutiao",
+      "platformName": "头条热搜",
+      "platformColor": "#FF5722",
+      "category": "其他热点",
+      "link": "https://www.toutiao.com/trending/7714641027785605682/",
+      "duoshanScore": 25,
+      "idea": "TA啥意思：把华为给鸿蒙6.2万员工加工资相关迷惑发言发给小火人解读",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「华为给鸿蒙6.2万员工加工资」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "仔仔世界搭场景讨论华为给鸿蒙6.2万员工加工资，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 197
+    },
+    {
+      "id": "1a0566c72702",
+      "rank": 18,
+      "title": "泰国总理时隔12天又来中国",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "toutiao",
+      "platformName": "头条热搜",
+      "platformColor": "#FF5722",
+      "category": "其他热点",
+      "link": "https://www.toutiao.com/trending/7714559419015053851/",
+      "duoshanScore": 25,
+      "idea": "用Open仔仔替你发起泰国总理时隔12天又来中国相关话题，精准匹配同好交流",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「泰国总理时隔12天又来中国」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起泰国总理时隔12天又来中国相关话题，精准匹配同好交流",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 198
+    },
+    {
+      "id": "5bb6d28242d5",
+      "rank": 19,
+      "title": "“股神”巴菲特去世",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "toutiao",
+      "platformName": "头条热搜",
+      "platformColor": "#FF5722",
+      "category": "其他热点",
+      "link": "https://www.toutiao.com/trending/7713789016864636970/",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论“股神”巴菲特去世，让仔仔们各抒己见",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「“股神”巴菲特去世」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "仔仔世界搭场景讨论“股神”巴菲特去世，让仔仔们各抒己见",
+        "tags": "#多闪仔仔 #有多闪不孤单"
+      },
+      "globalRank": 199
+    },
+    {
+      "id": "3fae5c26ebfc",
+      "rank": 20,
+      "title": "王楚钦把小勒布伦打摔拍了",
+      "hot": 0,
+      "hotDisplay": "-",
+      "platform": "toutiao",
+      "platformName": "头条热搜",
+      "platformColor": "#FF5722",
+      "category": "其他热点",
+      "link": "https://www.toutiao.com/trending/7713967486852497451/",
+      "duoshanScore": 25,
+      "idea": "仔仔世界搭场景讨论王楚钦把小勒布伦打摔拍了，让仔仔们各抒己见",
+      "brief": {
+        "zaiZaiPlay": "在仔仔世界发起「王楚钦把小勒布伦打摔拍了」话题活动，仔仔替你找到同好",
+        "skillBind": "技能：畅聊晚自习（【文字】小火人出二选一争）",
+        "circle": "圈层：综合圈",
+        "event": "KOC通用",
+        "script": "用Open仔仔替你发起王楚钦把小勒布伦打摔拍了相关话题，精准匹配同好交流",
         "tags": "#多闪仔仔 #有多闪不孤单"
       },
       "globalRank": 200
